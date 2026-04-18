@@ -1,0 +1,93 @@
+﻿@model QuickBookApp.ViewModel.SpaceVM.SpaceEditVM
+@using QuickBookApp.Models
+
+@{
+    ViewData["Title"] = "Edit Space";
+}
+
+@section Styles {
+    <link rel="stylesheet" href="~/css/SpaceEdit.css" asp-append-version="true" />
+}
+
+<div class="page-wrapper">
+
+    <div class="container-modern">
+
+        <div class="card-modern edit-card">
+
+            <!-- HEADER -->
+            <div class="edit-header">
+                <h2>Edit Space</h2>
+                <p>Update your space information easily</p>
+            </div>
+
+            <div class="card-body-modern">
+
+                <form asp-action="Edit">
+
+                    <input asp-for="Id" type="hidden" />
+
+                    <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+
+                    <div class="form-grid">
+
+                        <div class="field">
+                            <label asp-for="Name"></label>
+                            <input asp-for="Name" />
+                            <span asp-validation-for="Name" class="text-danger"></span>
+                        </div>
+
+                        <div class="field">
+                            <label asp-for="Location"></label>
+                            <input asp-for="Location" />
+                            <span asp-validation-for="Location" class="text-danger"></span>
+                        </div>
+
+                        <div class="field">
+                            <label asp-for="PricePerHour"></label>
+                            <input asp-for="PricePerHour" />
+                            <span asp-validation-for="PricePerHour" class="text-danger"></span>
+                        </div>
+
+                        <div class="field">
+                            <label asp-for="Capacity"></label>
+                            <input asp-for="Capacity" />
+                            <span asp-validation-for="Capacity" class="text-danger"></span>
+                        </div>
+
+                        <div class="field full">
+                            <label asp-for="Type"></label>
+                            <select asp-for="Type"
+                                    asp-items="Html.GetEnumSelectList<SpaceType>()">
+                                <option value="">Choose Type</option>
+                            </select>
+                        </div>
+
+                    </div>
+
+                    <!-- ACTIONS -->
+                    <div class="actions">
+
+                        <a asp-action="Index" class="btn-outline-modern">
+                            Back
+                        </a>
+
+                        <button type="submit" class="btn-gradient">
+                            Update Space
+                        </button>
+
+                    </div>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

@@ -1,0 +1,69 @@
+﻿@model QuickBookApp.ViewModel.Authentication.RegisterVM
+
+@section Styles {
+    <link rel="stylesheet" href="~/css/Register.css" asp-append-version="true" />
+}
+<div class="auth-container">
+
+    <div class="auth-card">
+
+        <h2 class="text-center mb-2" style="font-weight:700;">
+            Create Account 
+        </h2>
+
+        <p class="text-center text-muted mb-4">
+            Join us and start booking your space
+        </p>
+
+        <div asp-validation-summary="All" class="text-danger mb-2"></div>
+
+        <form asp-action="Register" method="post">
+
+            <div class="mb-3">
+                <label>Full Name</label>
+                <input asp-for="FullName" class="form-control" />
+                <span asp-validation-for="FullName" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label>Email</label>
+                <input asp-for="Email" class="form-control" />
+                <span asp-validation-for="Email" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label>Phone</label>
+                <input asp-for="PhoneNumber" class="form-control" />
+                <span asp-validation-for="PhoneNumber" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label>Password</label>
+                <input asp-for="Password" type="password" class="form-control" />
+                <span asp-validation-for="Password" class="text-danger"></span>
+            </div>
+
+            <div class="mb-4">
+                <label>Confirm Password</label>
+                <input asp-for="ConfirmPassword" type="password" class="form-control" />
+                <span asp-validation-for="ConfirmPassword" class="text-danger"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary w-100">
+                Create Account
+            </button>
+
+        </form>
+
+        <div class="text-center mt-4">
+            <span class="text-muted">Already have an account?</span>
+            <a asp-action="Login" class="auth-link">Login</a>
+        </div>
+
+    </div>
+
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

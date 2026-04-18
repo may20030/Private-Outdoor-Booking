@@ -1,0 +1,67 @@
+﻿@section Styles {
+<link rel="stylesheet" href="~/css/History.css" asp-append-version="true" />
+
+}
+@model IEnumerable<QuickBookApp.Models.Booking>
+
+@{
+    ViewData["Title"] = "Booking History";
+}
+
+<div class="history-wrapper">
+
+    <!-- Header -->
+    <div class="history-header">
+        <div>
+            <h1>Booking History</h1>
+            <p>All your past appointments in one place</p>
+        </div>
+
+        <a href="/Booking/Index" class="btn-back">
+            ← Back
+        </a>
+    </div>
+
+    @if (!Model.Any())
+    {
+        <!-- Empty State -->
+        <div class="empty-state">
+            <div class="empty-icon">📭</div>
+            <h2>No History Yet</h2>
+            <p>Your completed bookings will appear here once you finish appointments.</p>
+        </div>
+    }
+    else
+    {
+        <!-- Cards Grid -->
+        <div class="history-grid">
+
+            @foreach (var item in Model)
+            {
+                <div class="history-card">
+
+                    <div class="card-top">
+                        <div class="avatar">
+                            @item.CustomerName.Substring(0, 1).ToUpper()
+                        </div>
+
+                        <span class="status">Completed</span>
+                    </div>
+
+                    <h3>@item.CustomerName</h3>
+
+                    <p class="service">
+                        ✨ @item.EventType
+                    </p>
+
+                    <div class="card-bottom">
+                        <span>📅 @item.AppointmentDate.ToString("dd MMM yyyy")</span>
+                    </div>
+
+                </div>
+            }
+
+        </div>
+    }
+
+</div>

@@ -1,0 +1,126 @@
+﻿@using Microsoft.AspNetCore.Identity
+@inject SignInManager<QuickBookApp.Models.AppUser> SignInManager
+@inject UserManager<QuickBookApp.Models.AppUser> UserManager
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - QuickBookApp</title>
+    <script type="importmap"></script>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/QuickBookApp.styles.css" asp-append-version="true" />
+    @RenderSection("Styles", required: false)
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.13.1/font/bootstrap-icons.min.css" integrity="sha512-t7Few9xlddEmgd3oKZQahkNI4dS6l80+eGEzFQiqtyVYdvcSG2D3Iub77R20BdotfRPA9caaRkg1tyaJiPmO0g==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <header class="p-3">
+        <nav class="navbar navbar-expand-lg custom-navbar container py-2">
+            <div class="container-fluid">
+                <a class="navbar-brand d-flex align-items-center me-4" asp-area="" asp-controller="Home" asp-action="Index">
+                    <i class="bi bi-calendar-event-fill logo-icon me-2"></i>
+                    <span class="logo-text">QuickBook</span>
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0 align-items-center">
+                        <li class="nav-item me-2">
+                            <a class="nav-link active-pill" asp-controller="Home" asp-action="Index">Home</a>
+                        </li>
+                        <li class="nav-item me-2">
+                            <a class="nav-link pill" asp-controller="Booking" asp-action="Index">Bookings</a>
+                        </li>
+                        <li class="nav-item me-2">
+                            <a class="nav-link text-link" asp-controller="Booking" asp-action="History">History</a>
+                        </li>
+                        <li class="nav-item me-2">
+                            <a class="nav-link text-link" asp-controller="Space" asp-action="Index">Spaces</a>
+                        </li>
+                    </ul>
+
+                    <div class="d-flex align-items-center gap-3">
+
+                        @if (SignInManager.IsSignedIn(User))
+                        {
+                            var currentUser = await UserManager.GetUserAsync(User);
+                            var name = currentUser?.FullName ?? "User";
+
+                            <!-- LOGGED IN USER -->
+                            <div class="user-profile d-flex align-items-center">
+                                <div class="avatar-circle me-2">
+                                    @(name.Length > 0 ? name.Substring(0, 1).ToUpper() : "U")
+                                </div>
+
+                                <div class="welcome-text d-none d-md-block">
+                                    <small class="text-muted d-block">Welcome</small>
+                                    <strong>@name</strong>
+                                </div>
+                            </div>
+
+                            <!-- LOGOUT -->
+                            <form asp-controller="Account" asp-action="Logout" method="post">
+                                <button type="submit" class="btn btn-outline-danger btn-sm">
+                                    Logout
+                                </button>
+                            </form>
+                        }
+                        else
+                        {
+                           
+                            <a class="btn btn-primary btn-sm"
+                                   asp-controller="Account"
+                                   asp-action="Login">
+                                Login
+                            </a>
+                        }
+
+                        <!-- THEME TOGGLE -->
+                        <div class="theme-switch-wrapper">
+                            <input type="checkbox" id="theme-toggle" class="theme-checkbox">
+                            <label for="theme-toggle" class="theme-label">
+                                <i class="bi bi-sun-fill"></i>
+                                <i class="bi bi-moon-stars-fill"></i>
+                                <div class="ball"></div>
+                            </label>
+                        </div>
+
+                        <!-- BOOK BUTTON (only logged in) -->
+                        @if (SignInManager.IsSignedIn(User))
+                        {
+                            <a class="btn btn-book"
+                                   asp-controller="Booking"
+                                   asp-action="Create">
+                                Book Now
+                            </a>
+                        }
+
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <div id="main-class">
+    <div class="container">
+        <main role="main" class="pb-3">
+            @RenderBody()
+        </main>
+    </div>
+    </div>
+    <footer class="border-top footer text-muted">
+        <div class="container">
+            &copy; 2026 - QuickBookApp - <a asp-area="" asp-controller="Home" asp-action="Privacy">Privacy</a>
+        </div>
+    </footer>
+   
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

@@ -1,0 +1,24 @@
+﻿@{
+    ViewData["Title"] = "Fully Booked";
+}
+
+<div class="container d-flex align-items-center justify-content-center vh-100">
+    <div class="card text-center shadow-lg border-0 rounded-4 p-4" style="max-width: 500px;">
+        
+        <img src="~/images/full.png"
+             class="mx-auto mb-4"
+             style="width:120px;" />
+
+        <h2 class="fw-bold text-danger">Fully Booked </h2>
+
+        <p class="text-muted mt-3">
+            Sorry, all booking slots for today are taken.<br />
+            Please try again tomorrow or choose another date.
+        </p>
+
+        <a asp-action="Index" class="btn btn-primary mt-3 px-4 rounded-pill">
+            Back to Bookings
+        </a>
+
+    </div>
+</div>

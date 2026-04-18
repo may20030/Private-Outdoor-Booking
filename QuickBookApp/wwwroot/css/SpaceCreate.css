@@ -1,0 +1,149 @@
+﻿:root {
+    --bg: #f8fafc;
+    --card: #ffffff;
+    --text: #0f172a;
+    --muted: #64748b;
+    --accent: #14b8a6;
+    --accent2: #0ea5e9;
+    --border: #e2e8f0;
+    --shadow: rgba(0,0,0,.08);
+}
+
+/* Dark mode */
+[data-theme="dark"] {
+    --bg: #0f172a;
+    --card: #1e293b;
+    --text: #ffffff;
+    --muted: #cbd5e1;
+    --border: #334155;
+    --shadow: rgba(0,0,0,.4);
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+    transition: .3s;
+}
+
+/* Layout */
+.page-wrapper {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding: 40px 15px;
+}
+
+.container-modern {
+    max-width: 900px;
+    margin: auto;
+}
+
+/* Card */
+.card-modern {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 24px;
+    box-shadow: 0 20px 40px var(--shadow);
+    overflow: hidden;
+}
+
+/* Header */
+.create-header {
+    padding: 30px;
+    background: linear-gradient(135deg, var(--accent), var(--accent2));
+    color: #fff;
+    text-align: center;
+}
+
+    .create-header h2 {
+        font-weight: 800;
+        margin-bottom: 6px;
+    }
+
+    .create-header p {
+        opacity: .9;
+        margin: 0;
+    }
+
+/* Body */
+.card-body-modern {
+    padding: 30px;
+}
+
+/* Form grid */
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+}
+
+    .field.full {
+        grid-column: span 2;
+    }
+
+label {
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+/* Inputs */
+input, select {
+    padding: 12px 14px;
+    border-radius: 14px;
+    border: 1px solid var(--border);
+    outline: none;
+    transition: .2s;
+    background: transparent;
+    color: var(--text);
+}
+
+    input:focus, select:focus {
+        border-color: var(--accent);
+        box-shadow: 0 0 0 4px rgba(20,184,166,.15);
+    }
+
+/* Upload */
+.upload-modern {
+    border: 2px dashed var(--border);
+    border-radius: 16px;
+    padding: 25px;
+    text-align: center;
+    color: var(--muted);
+    transition: .3s;
+}
+
+    .upload-modern:hover {
+        border-color: var(--accent);
+    }
+
+/* Button */
+.btn-gradient {
+    background: linear-gradient(135deg, var(--accent), var(--accent2));
+    border: none;
+    color: #fff;
+    padding: 14px;
+    border-radius: 14px;
+    font-weight: 700;
+    transition: .3s;
+}
+
+    .btn-gradient:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 10px 25px rgba(20,184,166,.25);
+    }
+
+/* Responsive */
+@media (max-width: 768px) {
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .field.full {
+        grid-column: span 1;
+    }
+}

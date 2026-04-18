@@ -1,0 +1,695 @@
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\appsettings.Development.json
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\appsettings.json
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\QuickBookApp.staticwebassets.runtime.json
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\QuickBookApp.staticwebassets.endpoints.json
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\QuickBookApp.exe
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\QuickBookApp.deps.json
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\QuickBookApp.runtimeconfig.json
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\QuickBookApp.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\QuickBookApp.pdb
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\Humanizer.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\Microsoft.AspNetCore.Razor.Language.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\Microsoft.Build.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\Microsoft.Build.Framework.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\Microsoft.CodeAnalysis.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.Features.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\Microsoft.CodeAnalysis.Elfie.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\Microsoft.CodeAnalysis.Features.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\Microsoft.CodeAnalysis.Razor.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\Microsoft.CodeAnalysis.Scripting.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\Microsoft.CodeAnalysis.ExternalAccess.RazorCompiler.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\Microsoft.DiaSymReader.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\Microsoft.DotNet.Scaffolding.Shared.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Design.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\Microsoft.Extensions.DependencyModel.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\Microsoft.NET.StringTools.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\Microsoft.VisualStudio.SolutionPersistence.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\Microsoft.VisualStudio.Web.CodeGeneration.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\dotnet-aspnet-codegenerator-design.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\Mono.TextTemplating.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\Newtonsoft.Json.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\NuGet.Common.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\NuGet.Configuration.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\NuGet.DependencyResolver.Core.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\NuGet.Frameworks.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\NuGet.LibraryModel.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\NuGet.Packaging.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\NuGet.ProjectModel.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\NuGet.Protocol.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\NuGet.Versioning.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\System.CodeDom.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\System.Composition.AttributedModel.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\System.Composition.Convention.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\System.Composition.Hosting.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\System.Composition.Runtime.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\System.Composition.TypedParts.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\System.Configuration.ConfigurationManager.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\System.Reflection.MetadataLoadContext.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\System.Security.Cryptography.ProtectedData.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\af\Humanizer.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\ar\Humanizer.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\az\Humanizer.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\bg\Humanizer.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\bn-BD\Humanizer.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\cs\Humanizer.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\da\Humanizer.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\de\Humanizer.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\el\Humanizer.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\es\Humanizer.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\fa\Humanizer.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\fi-FI\Humanizer.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\fr\Humanizer.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\fr-BE\Humanizer.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\he\Humanizer.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\hr\Humanizer.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\hu\Humanizer.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\hy\Humanizer.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\id\Humanizer.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\is\Humanizer.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\it\Humanizer.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\ja\Humanizer.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\ko-KR\Humanizer.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\ku\Humanizer.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\lv\Humanizer.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\ms-MY\Humanizer.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\mt\Humanizer.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\nb\Humanizer.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\nb-NO\Humanizer.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\nl\Humanizer.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\pl\Humanizer.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\pt\Humanizer.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\ro\Humanizer.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\ru\Humanizer.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\sk\Humanizer.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\sl\Humanizer.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\sr\Humanizer.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\sr-Latn\Humanizer.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\sv\Humanizer.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\th-TH\Humanizer.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\tr\Humanizer.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\uk\Humanizer.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\uz-Cyrl-UZ\Humanizer.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\uz-Latn-UZ\Humanizer.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\vi\Humanizer.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\zh-CN\Humanizer.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\zh-Hans\Humanizer.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\zh-Hant\Humanizer.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Features.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Features.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Features.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Features.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Features.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Features.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Features.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Features.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Features.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Features.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Features.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Features.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Features.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\QuickBookApp.csproj.AssemblyReference.cache
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\rpswa.dswa.cache.json
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\QuickBookApp.GeneratedMSBuildEditorConfig.editorconfig
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\QuickBookApp.AssemblyInfoInputs.cache
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\QuickBookApp.AssemblyInfo.cs
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\QuickBookApp.csproj.CoreCompileInputs.cache
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\QuickBookApp.MvcApplicationPartsAssemblyInfo.cache
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\QuickBookApp.RazorAssemblyInfo.cache
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\QuickBookApp.RazorAssemblyInfo.cs
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\rjimswa.dswa.cache.json
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\scopedcss\bundle\QuickBookApp.styles.css
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\scopedcss\projectbundle\QuickBookApp.bundle.scp.css
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\compressed\8e6viqhg0c-{0}-61n19gt1b8-61n19gt1b8.gz
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\compressed\8157of51qg-{0}-bqjiyaj88i-bqjiyaj88i.gz
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\compressed\fbgoszjr10-{0}-c2jlpeoesf-c2jlpeoesf.gz
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\compressed\xso61x9x23-{0}-erw9l3u2r3-erw9l3u2r3.gz
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\compressed\ukeu2aepkw-{0}-aexeepp0ev-aexeepp0ev.gz
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\compressed\20oveohnkc-{0}-d7shbmvgxk-d7shbmvgxk.gz
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\compressed\x5vv78fonz-{0}-ausgxo2sd3-ausgxo2sd3.gz
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\compressed\z0vswwt21l-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\compressed\u7nj9e1dbo-{0}-cosvhxvwiu-cosvhxvwiu.gz
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\compressed\p6kph4v26q-{0}-ub07r2b239-ub07r2b239.gz
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\compressed\p9468e3uad-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\compressed\9rrl7z6e00-{0}-b7pk76d08c-b7pk76d08c.gz
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\compressed\wfpp4705ez-{0}-fsbi9cje9m-fsbi9cje9m.gz
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\compressed\iswraj2l7z-{0}-rzd6atqjts-rzd6atqjts.gz
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\compressed\9ib7qeps40-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\compressed\jbmlvqoyww-{0}-dxx9fxp4il-dxx9fxp4il.gz
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\compressed\fqu55l0jv5-{0}-jd9uben2k1-jd9uben2k1.gz
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\compressed\pgrf5gaq25-{0}-khv3u5hwcm-khv3u5hwcm.gz
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\compressed\yplan3n5cg-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\compressed\wqafvb19sj-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\compressed\ttw00hxcz3-{0}-c2oey78nd0-c2oey78nd0.gz
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\compressed\lxvhjkioa6-{0}-tdbxkamptv-tdbxkamptv.gz
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\compressed\ijqf1bjfk7-{0}-j5mq2jizvt-j5mq2jizvt.gz
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\compressed\n6oisoewbx-{0}-06098lyss8-06098lyss8.gz
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\compressed\e2xghr28ke-{0}-nvvlpmu67g-nvvlpmu67g.gz
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\compressed\ga8c9b9mh8-{0}-s35ty4nyc5-s35ty4nyc5.gz
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\compressed\t81mcufa4i-{0}-pj5nd1wqec-pj5nd1wqec.gz
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\compressed\mwdd23umpt-{0}-46ein0sx1k-46ein0sx1k.gz
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\compressed\h05hcslg8h-{0}-v0zj4ognzu-v0zj4ognzu.gz
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\compressed\kbddyu2cfr-{0}-37tfw0ft22-37tfw0ft22.gz
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\compressed\b93eclf0l3-{0}-hrwsygsryq-hrwsygsryq.gz
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\compressed\pily4t5ehf-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\compressed\vc2tp47zxw-{0}-ft3s53vfgj-ft3s53vfgj.gz
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\compressed\arjoipz9jy-{0}-6cfz1n2cew-6cfz1n2cew.gz
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\compressed\t1whr0oeai-{0}-6pdc2jztkx-6pdc2jztkx.gz
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\compressed\5lhsz5ejop-{0}-493y06b0oq-493y06b0oq.gz
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\compressed\57d1yc489g-{0}-iovd86k7lj-iovd86k7lj.gz
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\compressed\6mwdmdy37b-{0}-vr1egmr9el-vr1egmr9el.gz
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\compressed\evejggmadr-{0}-kbrnm935zg-kbrnm935zg.gz
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\compressed\26dbutg25y-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\compressed\zfqvrpfzn7-{0}-y7v9cxd14o-y7v9cxd14o.gz
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\compressed\j3q32bnip7-{0}-notf2xhcfb-notf2xhcfb.gz
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\compressed\47y2dugbcx-{0}-h1s4sie4z3-h1s4sie4z3.gz
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\compressed\yhp05fs4c2-{0}-63fj8s7r0e-63fj8s7r0e.gz
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\compressed\ljj2jgvwrz-{0}-0j3bgjxly4-0j3bgjxly4.gz
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\compressed\zh044ingyq-{0}-47otxtyo56-47otxtyo56.gz
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\compressed\3zwir7k840-{0}-4v8eqarkd7-4v8eqarkd7.gz
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\compressed\lvl0djn973-{0}-356vix0kms-356vix0kms.gz
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\compressed\rzye6k00i1-{0}-83jwlth58m-83jwlth58m.gz
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\compressed\tnm4ikdw6j-{0}-mrlpezrjn3-mrlpezrjn3.gz
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\compressed\ud0t6jznc4-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\compressed\404yrdvx4l-{0}-ag7o75518u-ag7o75518u.gz
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\compressed\k9bxskoxy5-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\compressed\59h49ed8ch-{0}-0i3buxo5is-0i3buxo5is.gz
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\compressed\0v8h4wj317-{0}-o1o13a6vjx-o1o13a6vjx.gz
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\compressed\rydlxfovb0-{0}-ttgo8qnofa-ttgo8qnofa.gz
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\compressed\b68cfmc58g-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\compressed\nnjbe372c7-{0}-muycvpuwrr-muycvpuwrr.gz
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\compressed\ns0d7t143s-{0}-87fc7y1x7t-87fc7y1x7t.gz
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\compressed\riebwwdpab-{0}-mlv21k5csn-mlv21k5csn.gz
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\compressed\z0ni7bc2xx-{0}-inidjbwtv6-inidjbwtv6.gz
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\compressed\ez67v3ywf6-{0}-inidjbwtv6-inidjbwtv6.gz
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\staticwebassets.build.json
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\staticwebassets.build.json.cache
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\staticwebassets.development.json
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\swae.build.ex.cache
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\QuickBoo.E18A9C27.Up2Date
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\QuickBookApp.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\refint\QuickBookApp.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\QuickBookApp.pdb
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\QuickBookApp.genruntimeconfig.cache
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\ref\QuickBookApp.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\compressed\zfxoreidwk-{0}-nlqkglsj7y-nlqkglsj7y.gz
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\Azure.Core.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\Azure.Identity.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\Microsoft.Bcl.AsyncInterfaces.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\Microsoft.Bcl.Cryptography.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\Microsoft.Data.SqlClient.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\Microsoft.Identity.Client.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\Microsoft.Identity.Client.Extensions.Msal.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\Microsoft.SqlServer.Server.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\System.ClientModel.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\System.Memory.Data.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\cs\Microsoft.Data.SqlClient.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\de\Microsoft.Data.SqlClient.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\es\Microsoft.Data.SqlClient.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\fr\Microsoft.Data.SqlClient.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\it\Microsoft.Data.SqlClient.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\ja\Microsoft.Data.SqlClient.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\ko\Microsoft.Data.SqlClient.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\pl\Microsoft.Data.SqlClient.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\ru\Microsoft.Data.SqlClient.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\tr\Microsoft.Data.SqlClient.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\bin\Debug\net10.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\compressed\9dat41lagh-{0}-ce3s7t6ldw-ce3s7t6ldw.gz
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\compressed\evnq3va5lv-{0}-93nfxundg0-93nfxundg0.gz
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\compressed\25zs47g263-{0}-qpt15lxtpz-qpt15lxtpz.gz
+E:\iti\.net\MVC\QuickBookApp\QuickBookApp\obj\Debug\net10.0\compressed\pr1mx96ywd-{0}-yoaz2gnyp2-yoaz2gnyp2.gz
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\QuickBookApp.csproj.AssemblyReference.cache
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\rpswa.dswa.cache.json
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\QuickBookApp.GeneratedMSBuildEditorConfig.editorconfig
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\QuickBookApp.AssemblyInfoInputs.cache
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\QuickBookApp.AssemblyInfo.cs
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\QuickBookApp.csproj.CoreCompileInputs.cache
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\QuickBookApp.MvcApplicationPartsAssemblyInfo.cache
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\QuickBookApp.RazorAssemblyInfo.cache
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\QuickBookApp.RazorAssemblyInfo.cs
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\QuickBookApp.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\refint\QuickBookApp.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\QuickBookApp.pdb
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\appsettings.Development.json
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\QuickBookApp.staticwebassets.endpoints.json
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\appsettings.json
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\QuickBookApp.staticwebassets.runtime.json
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\QuickBookApp.exe
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\QuickBookApp.deps.json
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\QuickBookApp.runtimeconfig.json
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\QuickBookApp.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\QuickBookApp.pdb
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\Azure.Core.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\Azure.Identity.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\Humanizer.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\Microsoft.AspNetCore.Razor.Language.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\Microsoft.Bcl.AsyncInterfaces.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\Microsoft.Bcl.Cryptography.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\Microsoft.Build.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\Microsoft.Build.Framework.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\Microsoft.CodeAnalysis.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.Features.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\Microsoft.CodeAnalysis.Elfie.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\Microsoft.CodeAnalysis.Features.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\Microsoft.CodeAnalysis.Razor.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\Microsoft.CodeAnalysis.Scripting.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\Microsoft.CodeAnalysis.ExternalAccess.RazorCompiler.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\Microsoft.Data.SqlClient.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\Microsoft.DiaSymReader.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\Microsoft.DotNet.Scaffolding.Shared.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Design.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\Microsoft.Extensions.DependencyModel.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\Microsoft.Identity.Client.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\Microsoft.Identity.Client.Extensions.Msal.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\Microsoft.NET.StringTools.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\Microsoft.SqlServer.Server.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\Microsoft.VisualStudio.SolutionPersistence.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\Microsoft.VisualStudio.Web.CodeGeneration.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\dotnet-aspnet-codegenerator-design.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\Mono.TextTemplating.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\Newtonsoft.Json.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\NuGet.Common.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\NuGet.Configuration.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\NuGet.DependencyResolver.Core.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\NuGet.Frameworks.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\NuGet.LibraryModel.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\NuGet.Packaging.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\NuGet.ProjectModel.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\NuGet.Protocol.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\NuGet.Versioning.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\System.ClientModel.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\System.CodeDom.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\System.Composition.AttributedModel.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\System.Composition.Convention.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\System.Composition.Hosting.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\System.Composition.Runtime.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\System.Composition.TypedParts.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\System.Configuration.ConfigurationManager.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\System.Memory.Data.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\System.Reflection.MetadataLoadContext.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\System.Security.Cryptography.ProtectedData.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\af\Humanizer.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\ar\Humanizer.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\az\Humanizer.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\bg\Humanizer.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\bn-BD\Humanizer.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\cs\Humanizer.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\da\Humanizer.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\de\Humanizer.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\el\Humanizer.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\es\Humanizer.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\fa\Humanizer.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\fi-FI\Humanizer.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\fr\Humanizer.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\fr-BE\Humanizer.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\he\Humanizer.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\hr\Humanizer.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\hu\Humanizer.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\hy\Humanizer.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\id\Humanizer.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\is\Humanizer.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\it\Humanizer.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\ja\Humanizer.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\ko-KR\Humanizer.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\ku\Humanizer.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\lv\Humanizer.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\ms-MY\Humanizer.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\mt\Humanizer.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\nb\Humanizer.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\nb-NO\Humanizer.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\nl\Humanizer.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\pl\Humanizer.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\pt\Humanizer.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\ro\Humanizer.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\ru\Humanizer.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\sk\Humanizer.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\sl\Humanizer.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\sr\Humanizer.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\sr-Latn\Humanizer.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\sv\Humanizer.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\th-TH\Humanizer.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\tr\Humanizer.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\uk\Humanizer.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\uz-Cyrl-UZ\Humanizer.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\uz-Latn-UZ\Humanizer.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\vi\Humanizer.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\zh-CN\Humanizer.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\zh-Hans\Humanizer.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\zh-Hant\Humanizer.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Features.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Features.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Features.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Features.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Features.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Features.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Features.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Features.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Features.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Features.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Features.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Features.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Features.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\cs\Microsoft.Data.SqlClient.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\de\Microsoft.Data.SqlClient.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\es\Microsoft.Data.SqlClient.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\fr\Microsoft.Data.SqlClient.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\it\Microsoft.Data.SqlClient.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\ja\Microsoft.Data.SqlClient.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\ko\Microsoft.Data.SqlClient.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\pl\Microsoft.Data.SqlClient.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\ru\Microsoft.Data.SqlClient.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\tr\Microsoft.Data.SqlClient.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\rjimswa.dswa.cache.json
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\scopedcss\bundle\QuickBookApp.styles.css
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\scopedcss\projectbundle\QuickBookApp.bundle.scp.css
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\compressed\pr1mx96ywd-{0}-yoaz2gnyp2-yoaz2gnyp2.gz
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\compressed\zfxoreidwk-{0}-nlqkglsj7y-nlqkglsj7y.gz
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\compressed\8e6viqhg0c-{0}-61n19gt1b8-61n19gt1b8.gz
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\compressed\8157of51qg-{0}-bqjiyaj88i-bqjiyaj88i.gz
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\compressed\fbgoszjr10-{0}-c2jlpeoesf-c2jlpeoesf.gz
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\compressed\xso61x9x23-{0}-erw9l3u2r3-erw9l3u2r3.gz
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\compressed\ukeu2aepkw-{0}-aexeepp0ev-aexeepp0ev.gz
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\compressed\20oveohnkc-{0}-d7shbmvgxk-d7shbmvgxk.gz
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\compressed\x5vv78fonz-{0}-ausgxo2sd3-ausgxo2sd3.gz
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\compressed\z0vswwt21l-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\compressed\u7nj9e1dbo-{0}-cosvhxvwiu-cosvhxvwiu.gz
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\compressed\p6kph4v26q-{0}-ub07r2b239-ub07r2b239.gz
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\compressed\p9468e3uad-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\compressed\9rrl7z6e00-{0}-b7pk76d08c-b7pk76d08c.gz
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\compressed\wfpp4705ez-{0}-fsbi9cje9m-fsbi9cje9m.gz
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\compressed\iswraj2l7z-{0}-rzd6atqjts-rzd6atqjts.gz
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\compressed\9ib7qeps40-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\compressed\jbmlvqoyww-{0}-dxx9fxp4il-dxx9fxp4il.gz
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\compressed\fqu55l0jv5-{0}-jd9uben2k1-jd9uben2k1.gz
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\compressed\pgrf5gaq25-{0}-khv3u5hwcm-khv3u5hwcm.gz
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\compressed\yplan3n5cg-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\compressed\wqafvb19sj-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\compressed\ttw00hxcz3-{0}-c2oey78nd0-c2oey78nd0.gz
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\compressed\lxvhjkioa6-{0}-tdbxkamptv-tdbxkamptv.gz
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\compressed\ijqf1bjfk7-{0}-j5mq2jizvt-j5mq2jizvt.gz
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\compressed\n6oisoewbx-{0}-06098lyss8-06098lyss8.gz
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\compressed\e2xghr28ke-{0}-nvvlpmu67g-nvvlpmu67g.gz
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\compressed\ga8c9b9mh8-{0}-s35ty4nyc5-s35ty4nyc5.gz
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\compressed\t81mcufa4i-{0}-pj5nd1wqec-pj5nd1wqec.gz
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\compressed\mwdd23umpt-{0}-46ein0sx1k-46ein0sx1k.gz
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\compressed\h05hcslg8h-{0}-v0zj4ognzu-v0zj4ognzu.gz
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\compressed\kbddyu2cfr-{0}-37tfw0ft22-37tfw0ft22.gz
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\compressed\b93eclf0l3-{0}-hrwsygsryq-hrwsygsryq.gz
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\compressed\pily4t5ehf-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\compressed\vc2tp47zxw-{0}-ft3s53vfgj-ft3s53vfgj.gz
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\compressed\arjoipz9jy-{0}-6cfz1n2cew-6cfz1n2cew.gz
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\compressed\t1whr0oeai-{0}-6pdc2jztkx-6pdc2jztkx.gz
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\compressed\5lhsz5ejop-{0}-493y06b0oq-493y06b0oq.gz
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\compressed\57d1yc489g-{0}-iovd86k7lj-iovd86k7lj.gz
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\compressed\6mwdmdy37b-{0}-vr1egmr9el-vr1egmr9el.gz
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\compressed\evejggmadr-{0}-kbrnm935zg-kbrnm935zg.gz
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\compressed\26dbutg25y-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\compressed\zfqvrpfzn7-{0}-y7v9cxd14o-y7v9cxd14o.gz
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\compressed\j3q32bnip7-{0}-notf2xhcfb-notf2xhcfb.gz
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\compressed\47y2dugbcx-{0}-h1s4sie4z3-h1s4sie4z3.gz
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\compressed\yhp05fs4c2-{0}-63fj8s7r0e-63fj8s7r0e.gz
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\compressed\ljj2jgvwrz-{0}-0j3bgjxly4-0j3bgjxly4.gz
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\compressed\zh044ingyq-{0}-47otxtyo56-47otxtyo56.gz
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\compressed\3zwir7k840-{0}-4v8eqarkd7-4v8eqarkd7.gz
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\compressed\lvl0djn973-{0}-356vix0kms-356vix0kms.gz
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\compressed\rzye6k00i1-{0}-83jwlth58m-83jwlth58m.gz
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\compressed\tnm4ikdw6j-{0}-mrlpezrjn3-mrlpezrjn3.gz
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\compressed\ud0t6jznc4-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\compressed\404yrdvx4l-{0}-ag7o75518u-ag7o75518u.gz
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\compressed\k9bxskoxy5-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\compressed\59h49ed8ch-{0}-0i3buxo5is-0i3buxo5is.gz
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\compressed\0v8h4wj317-{0}-o1o13a6vjx-o1o13a6vjx.gz
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\compressed\rydlxfovb0-{0}-ttgo8qnofa-ttgo8qnofa.gz
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\compressed\b68cfmc58g-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\compressed\nnjbe372c7-{0}-muycvpuwrr-muycvpuwrr.gz
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\compressed\ns0d7t143s-{0}-87fc7y1x7t-87fc7y1x7t.gz
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\compressed\riebwwdpab-{0}-mlv21k5csn-mlv21k5csn.gz
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\compressed\z0ni7bc2xx-{0}-inidjbwtv6-inidjbwtv6.gz
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\compressed\ez67v3ywf6-{0}-inidjbwtv6-inidjbwtv6.gz
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\staticwebassets.build.json
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\staticwebassets.build.json.cache
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\staticwebassets.development.json
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\swae.build.ex.cache
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\QuickBoo.E18A9C27.Up2Date
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\QuickBookApp.genruntimeconfig.cache
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\ref\QuickBookApp.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\compressed\25zs47g263-{0}-qpt15lxtpz-qpt15lxtpz.gz
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\compressed\u7e027wfoh-{0}-60zgh4ndaq-60zgh4ndaq.gz
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\compressed\ymh7icgj30-{0}-97j32et81q-97j32et81q.gz
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\compressed\0zfm641hf8-{0}-40pin4cw3t-40pin4cw3t.gz
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\compressed\evnq3va5lv-{0}-de6dmhhoj0-de6dmhhoj0.gz
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\compressed\sqpqp34x17-{0}-a3h07fno0c-a3h07fno0c.gz
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\compressed\e74d3ffhg8-{0}-fo6kaxuyow-fo6kaxuyow.gz
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\compressed\ife62ov6zx-{0}-nzuottm6uw-nzuottm6uw.gz
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\compressed\c23zl02ji5-{0}-kaxzumxurb-kaxzumxurb.gz
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\compressed\6pd58dbcqh-{0}-cqv7i7ewt4-cqv7i7ewt4.gz
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\bin\Debug\net10.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\compressed\gykv1f3odo-{0}-eev12wedw6-eev12wedw6.gz
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\compressed\mv7shtzjpo-{0}-3r8b2a0bt1-3r8b2a0bt1.gz
+E:\iti\.net\MVC\PrivateOutdoor BookingApp\QuickBookApp\obj\Debug\net10.0\compressed\9dat41lagh-{0}-7scbmi7dqo-7scbmi7dqo.gz

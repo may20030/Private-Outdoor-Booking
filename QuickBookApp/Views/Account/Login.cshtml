@@ -1,0 +1,55 @@
+﻿@model QuickBookApp.ViewModel.Authentication.LoginVM
+@section Styles {
+    <link rel="stylesheet" href="~/css/Register.css" asp-append-version="true" />
+}
+<div class="auth-container">
+
+    <div class="auth-card">
+
+        <!-- Title -->
+        <div class="text-center mb-4">
+            <h2 style="font-weight:700;">Welcome Back </h2>
+            <p class="text-muted">Login to continue booking your space</p>
+        </div>
+
+        <!-- Validation -->
+        <div asp-validation-summary="All" class="text-danger mb-2"></div>
+
+        <!-- Form -->
+        <form asp-action="Login" method="post">
+
+            <div class="mb-3">
+                <label>Email</label>
+                <input asp-for="Email" class="form-control" placeholder="Enter your email" />
+                <span asp-validation-for="Email" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label>Password</label>
+                <input asp-for="Password" type="password" class="form-control" placeholder="••••••••" />
+                <span asp-validation-for="Password" class="text-danger"></span>
+            </div>
+
+            <small class="text-muted d-block mb-3">
+                Enter your credentials to access your account
+            </small>
+
+            <button type="submit" class="btn btn-primary w-100">
+                Login
+            </button>
+
+        </form>
+
+        <!-- Footer -->
+        <div class="text-center mt-4">
+            <span class="text-muted">Don't have an account?</span>
+            <a asp-action="Register" class="auth-link">Create account</a>
+        </div>
+
+    </div>
+
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

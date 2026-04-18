@@ -1,0 +1,101 @@
+﻿:root {
+    --bg: #f8fafc;
+    --card: #ffffff;
+    --text: #0f172a;
+    --muted: #64748b;
+    --primary: #0ea5e9;
+    --secondary: #14b8a6;
+    --border: #e2e8f0;
+    --shadow: rgba(0,0,0,.08);
+    --radius: 18px;
+    --transition: 0.3s ease;
+}
+
+/* DARK MODE */
+[data-theme="dark"] {
+    --bg: #0f172a;
+    --card: #1e293b;
+    --text: #f8fafc;
+    --muted: #94a3b8;
+    --primary: #38bdf8;
+    --secondary: #2dd4bf;
+    --border: #334155;
+    --shadow: rgba(0,0,0,.4);
+}
+
+/* BODY */
+body {
+    background: var(--bg);
+    color: var(--text);
+    transition: var(--transition);
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* CENTER CONTAINER */
+.auth-container {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: radial-gradient(circle at top left, rgba(14,165,233,0.15), transparent 40%), radial-gradient(circle at bottom right, rgba(20,184,166,0.15), transparent 40%);
+}
+
+/* CARD */
+.auth-card {
+    width: 430px;
+    padding: 35px;
+    border-radius: var(--radius);
+    background: var(--card);
+    border: 1px solid var(--border);
+    box-shadow: 0 15px 40px var(--shadow);
+    transition: var(--transition);
+}
+
+/* INPUTS */
+.form-control {
+    border-radius: 12px;
+    padding: 12px;
+    border: 1px solid var(--border);
+    background: transparent;
+    color: var(--text);
+    transition: var(--transition);
+}
+
+    .form-control:focus {
+        border-color: var(--primary);
+        box-shadow: 0 0 0 4px rgba(56,189,248,0.15);
+        outline: none;
+    }
+
+/* LABEL */
+label {
+    font-size: 13px;
+    color: var(--muted);
+    margin-bottom: 6px;
+}
+
+/* BUTTON */
+.btn-primary {
+    background: linear-gradient(135deg, var(--primary), var(--secondary));
+    border: none;
+    border-radius: 12px;
+    padding: 12px;
+    font-weight: 600;
+    transition: var(--transition);
+}
+
+    .btn-primary:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 10px 25px var(--shadow);
+    }
+
+/* LINK */
+.auth-link {
+    color: var(--primary);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+    .auth-link:hover {
+        text-decoration: underline;
+    }

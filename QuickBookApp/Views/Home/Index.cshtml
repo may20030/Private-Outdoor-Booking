@@ -1,0 +1,193 @@
+﻿@using QuickBookApp.ViewModel
+@model HomeVM
+@section Styles {
+     <link rel="stylesheet" href="~/css/Hero.css" asp-append-version="true" />
+}
+@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="container-fluid px-4 py-5">
+    <div class="row g-4">
+        <div class="col-lg-8">
+            <div id="heroCarousel" class="carousel slide carousel-fade h-100" data-bs-ride="carousel">
+                <div class="carousel-indicators custom-indicators">
+                    <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" aria-current="true"></button>
+                    <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1"></button>
+                   
+                </div>
+
+                <div class="carousel-inner h-100 rounded-4 shadow-lg ">
+                    <div class="carousel-item active h-100">
+                        <div class="overlay-gradient"></div>
+                        <img src="https://i.pinimg.com/1200x/09/9d/c6/099dc6eb86cedf45bfc8905e9230ba85.jpg" class="d-block w-100 h-100 object-fit-cover" alt="Booking">
+                        <div class="carousel-caption custom-caption text-start">
+                            <h1 class="display-4 fw-bold mb-3">Book Your<br>Appointment<br>Easily</h1>
+                            <p class="lead mb-4 opacity-75">Schedule services, appointments, and rentals instantly with QuickBook. Seamless booking for everyone.</p>
+                            <div class="d-flex gap-3">
+                                <a asp-controller="Booking" asp-action="Create" class="btn btn-teal px-5 py-2 fw-bold">Book Now</a>
+                                <a asp-controller="Booking" asp-action="Index" class="btn btn-outline-light px-4 py-2 d-none d-md-inline-block">View Bookings</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item h-100">
+                        <div class="overlay-gradient"></div>
+                        <img src="https://i.pinimg.com/736x/42/35/3e/42353e63b9cb261bbfef1791743ed175.jpg" class="d-block w-100 h-100 object-fit-cover" alt="Office">
+                        <div class="carousel-caption custom-caption text-start">
+                            <h1 class="display-4 fw-bold mb-3">Streamline Your<br>Workflow</h1>
+                            <p class="lead mb-4 opacity-75">Experience the fastest way to manage your professional calendar.</p>
+                            <a asp-controller="Booking" asp-action="Create" class="btn btn-teal px-5 py-2 fw-bold">Get Started</a>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon-custom" aria-hidden="true"><i class="bi bi-chevron-left"></i></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon-custom" aria-hidden="true"><i class="bi bi-chevron-right"></i></span>
+                </button>
+            </div>
+        </div>
+
+        <div class="col-lg-4 d-flex flex-column gap-4">
+            <div class="side-card rounded-4 overflow-hidden position-relative flex-grow-1 shadow">
+                <div class="overlay-gradient-sm"></div>
+                <img src="https://i.pinimg.com/736x/89/50/35/8950355d037694498e0ebaa3ef4a8830.jpg" class="w-100 h-100 object-fit-cover" alt="Medical Clinic">
+                <div class="side-card-content p-4 text-white">
+                    <h3 class="fw-bold">Effortless Online<br>Scheduling</h3>
+                    <p class="small opacity-75">Simplify your life. Book consultations, visits, and appointments on your schedule, anytime.</p>
+                </div>
+            </div>
+
+            <div class="side-card rounded-4 overflow-hidden position-relative flex-grow-1 shadow">
+                <div class="overlay-gradient-sm"></div>
+                <img src="https://i.pinimg.com/736x/49/1b/bd/491bbd6d8c316dd3883af7849309e178.jpg" class="w-100 h-100 object-fit-cover" alt="Manage">
+                <div class="side-card-content p-4 text-white">
+                    <h3 class="fw-bold">Manage Your<br>Bookings<br>Effortlessly</h3>
+                    <p class="small opacity-75">Get a real-time view of your calendar and appointments. Always organized, always on time.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Modern Features Section -->
+<section class="features-section py-5">
+    <div class="container">
+
+        <!-- Title -->
+        <div class="text-center mb-5">
+            <span class="mini-title">WHY QUICKBOOK</span>
+            <h2 class="fw-bold display-6 mt-2">Everything You Need<br />To Book Faster</h2>
+            <p class="text-muted mx-auto" style="max-width:600px;">
+                A smarter way to manage appointments, reservations, and schedules with a seamless experience.
+            </p>
+        </div>
+
+        <!-- Cards -->
+        <div class="row g-4">
+
+            <!-- Card 1 -->
+            <div class="col-md-4">
+                <div class="feature-box h-100">
+                    <div class="icon-circle">
+                        <i class="bi bi-calendar-check"></i>
+                    </div>
+                    <h4 class="fw-bold mt-4">Instant Booking</h4>
+                    <p class="text-muted">
+                        Reserve appointments and spaces in seconds with a smooth booking flow.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="col-md-4">
+                <div class="feature-box h-100 active-card">
+                    <div class="icon-circle">
+                        <i class="bi bi-clock-history"></i>
+                    </div>
+                    <h4 class="fw-bold mt-4">Real-Time Availability</h4>
+                    <p class="text-muted">
+                        See open slots instantly and avoid double-booking problems.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="col-md-4">
+                <div class="feature-box h-100">
+                    <div class="icon-circle">
+                        <i class="bi bi-phone"></i>
+                    </div>
+                    <h4 class="fw-bold mt-4">Mobile Friendly</h4>
+                    <p class="text-muted">
+                        Book and manage appointments anytime from any device.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- Top Spaces Section -->
+<section class="top-spaces-section py-5">
+
+    <div class="container">
+
+        <div class="text-center mb-5">
+            <span class="mini-title">TOP PICKS</span>
+            <h2 class="fw-bold display-6 mt-2">Best Spaces For You</h2>
+            <p class="text-muted">Hand-picked spaces with highest quality and reviews</p>
+        </div>
+
+        <div class="row g-4">
+
+            @foreach (var item in Model.TopSpaces)
+            {
+                var img = item.Images != null && item.Images.Any()
+                    ? item.Images.First()
+                    : "/images/no-image.jpg";
+
+                <div class="col-md-4 col-lg-4">
+
+                    <div class="space-card h-100">
+
+                        <div class="space-img-wrapper">
+                            <img src="@img" class="w-100 space-img" />
+                            <span class="badge-type">@item.Type</span>
+                        </div>
+
+                        <div class="p-4">
+
+                            <h4 class="fw-bold">@item.Name</h4>
+
+                            <p class="text-muted mb-1">
+                                📍 @item.Location
+                            </p>
+
+                            <p class="price-text">
+                                $@item.PricePerHour / hour
+                            </p>
+
+                            <a asp-controller="Booking"
+                                   asp-action="Create"
+                                   asp-route-spaceId="@item.Id"
+                                   class="btn btn-teal w-100 mt-3">
+                                Book Now
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+            }
+
+        </div>
+
+    </div>
+
+</section>

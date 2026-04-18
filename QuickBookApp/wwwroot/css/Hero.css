@@ -1,0 +1,273 @@
+﻿/* =========================
+   Root Variables (Light)
+========================= */
+:root {
+    --primary-teal: #008b9b;
+    --hero-height: 600px;
+    --text-color: #ffffff;
+    --overlay-main: rgba(0, 0, 0, 0.4);
+    --overlay-strong: rgba(0, 0, 0, 0.8);
+    --overlay-soft: rgba(0, 0, 0, 0.2);
+    --card-border: transparent;
+}
+
+/* =========================
+   Dark Mode Variables
+========================= */
+[data-theme="dark"] {
+    --overlay-main: rgba(0, 0, 0, 0.85);
+    --overlay-strong: rgba(0, 0, 0, 0.95);
+    --overlay-soft: rgba(0, 0, 0, 0.6);
+    --card-border: #333;
+}
+
+/* =========================
+   Hero Carousel
+========================= */
+#heroCarousel {
+    height: var(--hero-height);
+}
+
+/* Overlay Large */
+.overlay-gradient {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient( 90deg, var(--overlay-strong) 0%, var(--overlay-soft) 60%, transparent 100% );
+    z-index: 1;
+}
+
+/* Overlay Small Cards */
+.overlay-gradient-sm {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient( 180deg, rgba(0,0,0,0.1) 0%, var(--overlay-main) 100% );
+    z-index: 1;
+}
+
+/* Caption */
+.custom-caption {
+    z-index: 2;
+    bottom: 20% !important;
+    left: 8% !important;
+    max-width: 450px;
+    color: var(--text-color);
+}
+
+/* Side Cards */
+.side-card {
+    border: 1px solid var(--card-border);
+    transition: all 0.3s ease;
+}
+
+.side-card-content {
+    position: absolute;
+    bottom: 0;
+    z-index: 2;
+    color: var(--text-color);
+}
+
+/* =========================
+   Buttons
+========================= */
+.btn-teal {
+    background-color: var(--primary-teal);
+    border-color: var(--primary-teal);
+    color: #fff;
+    transition: all 0.3s ease;
+}
+
+    .btn-teal:hover {
+        background-color: #007685;
+        color: #fff;
+        transform: translateY(-2px);
+    }
+
+/* =========================
+   Carousel Controls
+========================= */
+.carousel-control-prev-icon-custom,
+.carousel-control-next-icon-custom {
+    font-size: 1.5rem;
+    color: #fff;
+    z-index: 5;
+}
+
+/* =========================
+   Indicators (Dots)
+========================= */
+.custom-indicators [data-bs-target] {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    margin: 0 5px;
+    background-color: #fff;
+    opacity: 0.5;
+    transition: all 0.3s ease;
+}
+
+.custom-indicators .active {
+    opacity: 1;
+}
+
+/* =========================
+   Images Fix
+========================= */
+.object-fit-cover {
+    object-fit: cover;
+}
+
+/* =========================
+   Responsive
+========================= */
+@media (max-width: 991px) {
+    #heroCarousel {
+        height: 450px;
+    }
+
+    .side-card {
+        height: 250px;
+    }
+}
+
+
+/*****************************************************************/
+/* =========================
+   Features Section
+========================= */
+
+.features-section {
+    background: linear-gradient(180deg,var(--section-soft),var(--section-bg));
+    transition: .3s;
+}
+
+.mini-title {
+    color: var(--primary-teal);
+    font-weight: 700;
+    letter-spacing: 2px;
+    font-size: 13px;
+}
+
+.features-section h2 {
+    color: var(--title-color);
+}
+
+.features-section p {
+    color: var(--muted-color);
+}
+
+.feature-box {
+    background: var(--box-bg);
+    border: 1px solid var(--box-border);
+    border-radius: 24px;
+    padding: 40px 30px;
+    text-align: center;
+    box-shadow: 0 10px 30px var(--box-shadow);
+    transition: .3s;
+}
+
+    .feature-box h4 {
+        color: var(--title-color);
+    }
+
+    .feature-box p {
+        color: var(--muted-color);
+    }
+
+    .feature-box:hover {
+        transform: translateY(-8px);
+    }
+
+.active-card {
+    background: var(--primary-teal);
+}
+
+    .active-card h4,
+    .active-card p {
+        color: #fff !important;
+    }
+
+.icon-circle {
+    width: 75px;
+    height: 75px;
+    border-radius: 50%;
+    background: var(--primary-teal);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+    font-size: 28px;
+}
+
+.active-card .icon-circle {
+    background: #fff;
+    color: var(--primary-teal);
+}
+/***********************************************/
+/* =========================
+   Top Spaces Section
+========================= */
+
+.top-spaces-section {
+    background: linear-gradient(180deg,var(--section-soft),var(--section-bg));
+}
+
+.space-card {
+    background: var(--box-bg);
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px var(--box-shadow);
+    border: 1px solid var(--box-border);
+    transition: .3s;
+}
+
+    .space-card:hover {
+        transform: translateY(-8px);
+    }
+
+.space-img-wrapper {
+    position: relative;
+    height: 220px;
+    overflow: hidden;
+}
+
+.space-img {
+    height: 100%;
+    object-fit: cover;
+    transition: .3s;
+}
+
+.space-card:hover .space-img {
+    transform: scale(1.05);
+}
+
+.badge-type {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background: var(--primary-teal);
+    color: #fff;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+.price-text {
+    font-weight: 600;
+    color: var(--primary-teal);
+}
+
+/* Dark mode support automatically */
+[data-theme="dark"] .space-card h4 {
+    color: #fff;
+}
+
+[data-theme="dark"] .space-card p {
+    color: #cbd5e1;
+}

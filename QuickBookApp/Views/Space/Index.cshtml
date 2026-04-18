@@ -1,0 +1,146 @@
+﻿@model IEnumerable<QuickBookApp.ViewModel.SpaceVM.SpaceListVM>
+
+@{
+    ViewData["Title"] = "Outdoor Spaces";
+}
+
+@section Styles {
+    <link rel="stylesheet" href="~/css/SpaceIndex.css" asp-append-version="true" />
+}
+
+<div class="page-wrapper">
+
+    <div class="container-modern">
+
+        <!-- HERO -->
+        <div class="hero-modern">
+
+            <div>
+                <h1>Find Your Perfect Space</h1>
+                <p>Book beautiful outdoor places for events, meetings, birthdays and more</p>
+            </div>
+
+            <a asp-action="Create" class="btn-gradient">
+                + Add New Space
+            </a>
+
+        </div>
+
+        <!-- GRID -->
+        @if (Model.Any())
+        {
+            <div class="cards-grid">
+
+                @foreach (var item in Model)
+                {
+                    var firstImage = item.Images != null && item.Images.Any()
+                        ? item.Images.First()
+                        : "/images/no-image.jpg";
+
+                    <div class="space-card position-relative">
+                        <a asp-action="Details"
+                           asp-route-id="@item.Id"
+                           class="card-link-overlay"></a>
+                        <img src="@firstImage" class="space-img" />
+
+                        <div class="space-body">
+
+                            <div class="top-row">
+                                <span class="badge">@item.Type</span>
+                                <span class="price">$@item.PricePerHour / hr</span>
+                            </div>
+
+                            <h3>@item.Name</h3>
+
+                            <p class="muted">📍 @item.Location</p>
+                            <p class="muted">👥 @item.Capacity People</p>
+
+                            <!-- ACTIONS -->
+                            <div class="actions">
+
+                                <a asp-action="Edit"
+                                       asp-route-id="@item.Id"
+                                       class="btn-outline-modern">
+                                    Edit
+                                </a>
+
+                                <button class="btn-danger-modern"
+                                        data-bs-toggle="modal"
+                                        data-bs-target="#deleteModal"
+                                        onclick="setDeleteId(@item.Id)">
+                                    Delete
+                                </button>
+
+                            </div>
+
+                            <a asp-controller="Booking"
+                                   asp-action="Create"
+                                   asp-route-spaceId="@item.Id"
+                                   class="btn-gradient full-btn">
+                                Book Now
+                            </a>
+
+                        </div>
+
+                    </div>
+                }
+
+            </div>
+        }
+        else
+        {
+            <div class="empty-state">
+                <h3>No Spaces Found</h3>
+                <p>Start by adding your first outdoor space</p>
+
+                <a asp-action="Create" class="btn-gradient">
+                    Add Space
+                </a>
+            </div>
+        }
+
+    </div>
+
+</div>
+
+<!-- DELETE MODAL -->
+<div class="modal fade" id="deleteModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+
+        <div class="modal-content modal-modern">
+
+            <div class="modal-header">
+                <h5>Delete Space</h5>
+            </div>
+
+            <div class="modal-body text-center">
+                <p>Are you sure you want to delete this space?</p>
+                <small>This action cannot be undone</small>
+            </div>
+
+            <div class="modal-footer">
+
+                <form asp-action="DeleteConfirmed" method="post">
+                    <input type="hidden" name="id" id="deleteId" />
+
+                    <button type="submit" class="btn-danger-modern">
+                        Yes, Delete
+                    </button>
+                </form>
+
+                <button class="btn-outline-modern" data-bs-dismiss="modal">
+                    Cancel
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+</div>
+
+<script>
+    function setDeleteId(id) {
+        document.getElementById("deleteId").value = id;
+    }
+</script>

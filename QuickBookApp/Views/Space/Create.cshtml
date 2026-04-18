@@ -1,0 +1,89 @@
+﻿@model QuickBookApp.ViewModel.SpaceVM.SpaceCreateVM
+
+@{
+    ViewData["Title"] = "Create Space";
+}
+
+@section Styles {
+    <link rel="stylesheet" href="~/css/SpaceCreate.css" asp-append-version="true" />
+}
+
+<div class="page-wrapper">
+
+    <div class="container-modern">
+
+        <div class="card-modern create-card">
+
+            <!-- Header -->
+            <div class="create-header">
+                <h2>Add New Outdoor Space</h2>
+                <p>Fill all details to publish your space for booking</p>
+            </div>
+
+            <div class="card-body-modern">
+
+                <form asp-action="Create" method="post" enctype="multipart/form-data">
+
+                    <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+
+                    <div class="form-grid">
+
+                        <div class="field">
+                            <label asp-for="Name"></label>
+                            <input asp-for="Name" placeholder="Enter space name" />
+                            <span asp-validation-for="Name" class="text-danger"></span>
+                        </div>
+
+                        <div class="field">
+                            <label asp-for="Location"></label>
+                            <input asp-for="Location" placeholder="Enter location" />
+                            <span asp-validation-for="Location" class="text-danger"></span>
+                        </div>
+
+                        <div class="field">
+                            <label asp-for="PricePerHour"></label>
+                            <input asp-for="PricePerHour" placeholder="Hourly price" />
+                            <span asp-validation-for="PricePerHour" class="text-danger"></span>
+                        </div>
+
+                        <div class="field">
+                            <label asp-for="Capacity"></label>
+                            <input asp-for="Capacity" placeholder="Capacity" />
+                            <span asp-validation-for="Capacity" class="text-danger"></span>
+                        </div>
+
+                        <div class="field full">
+                            <label asp-for="Type"></label>
+                            <select asp-for="Type" asp-items="Html.GetEnumSelectList<SpaceType>()">
+                                <option value="">Choose Type</option>
+                            </select>
+                            <span asp-validation-for="Type" class="text-danger"></span>
+                        </div>
+
+                        <div class="field full">
+                            <label>Upload Images</label>
+                            <div class="upload-modern">
+                                <input type="file" name="Images" multiple />
+                                <small>Drag & drop or browse images</small>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <button type="submit" class="btn-gradient w-100 mt-4">
+                        Save Space
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

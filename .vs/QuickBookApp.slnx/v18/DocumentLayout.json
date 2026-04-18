@@ -1,0 +1,986 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|e:\\iti\\.net\\mvc\\privateoutdoor bookingapp\\quickbookapp\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|solutionrelative:quickbookapp\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|e:\\iti\\.net\\mvc\\privateoutdoor bookingapp\\quickbookapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|solutionrelative:quickbookapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|e:\\iti\\.net\\mvc\\privateoutdoor bookingapp\\quickbookapp\\bookingdbcontext\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|solutionrelative:quickbookapp\\bookingdbcontext\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|e:\\iti\\.net\\mvc\\privateoutdoor bookingapp\\quickbookapp\\controllers\\bookingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|solutionrelative:quickbookapp\\controllers\\bookingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|e:\\iti\\.net\\mvc\\privateoutdoor bookingapp\\quickbookapp\\models\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|solutionrelative:quickbookapp\\models\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|e:\\iti\\.net\\mvc\\privateoutdoor bookingapp\\quickbookapp\\services\\implementations\\imageservice\\imageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|solutionrelative:quickbookapp\\services\\implementations\\imageservice\\imageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|e:\\iti\\.net\\mvc\\privateoutdoor bookingapp\\quickbookapp\\data\\dbseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|solutionrelative:quickbookapp\\data\\dbseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|e:\\iti\\.net\\mvc\\privateoutdoor bookingapp\\quickbookapp\\models\\space.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|solutionrelative:quickbookapp\\models\\space.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|e:\\iti\\.net\\mvc\\privateoutdoor bookingapp\\quickbookapp\\controllers\\spacecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|solutionrelative:quickbookapp\\controllers\\spacecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|e:\\iti\\.net\\mvc\\privateoutdoor bookingapp\\quickbookapp\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|solutionrelative:quickbookapp\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|e:\\iti\\.net\\mvc\\privateoutdoor bookingapp\\quickbookapp\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|solutionrelative:quickbookapp\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|e:\\iti\\.net\\mvc\\privateoutdoor bookingapp\\quickbookapp\\wwwroot\\css\\login.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|solutionrelative:quickbookapp\\wwwroot\\css\\login.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|e:\\iti\\.net\\mvc\\privateoutdoor bookingapp\\quickbookapp\\wwwroot\\css\\register.css||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|solutionrelative:quickbookapp\\wwwroot\\css\\register.css||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|e:\\iti\\.net\\mvc\\privateoutdoor bookingapp\\quickbookapp\\views\\space\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|solutionrelative:quickbookapp\\views\\space\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|e:\\iti\\.net\\mvc\\privateoutdoor bookingapp\\quickbookapp\\wwwroot\\css\\spacecreate.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|solutionrelative:quickbookapp\\wwwroot\\css\\spacecreate.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|e:\\iti\\.net\\mvc\\privateoutdoor bookingapp\\quickbookapp\\views\\space\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|solutionrelative:quickbookapp\\views\\space\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|e:\\iti\\.net\\mvc\\privateoutdoor bookingapp\\quickbookapp\\viewmodel\\authentication\\registervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|solutionrelative:quickbookapp\\viewmodel\\authentication\\registervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|e:\\iti\\.net\\mvc\\privateoutdoor bookingapp\\quickbookapp\\viewmodel\\authentication\\loginvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|solutionrelative:quickbookapp\\viewmodel\\authentication\\loginvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|e:\\iti\\.net\\mvc\\privateoutdoor bookingapp\\quickbookapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|solutionrelative:quickbookapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|e:\\iti\\.net\\mvc\\privateoutdoor bookingapp\\quickbookapp\\wwwroot\\css\\spacedetails.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|solutionrelative:quickbookapp\\wwwroot\\css\\spacedetails.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|e:\\iti\\.net\\mvc\\privateoutdoor bookingapp\\quickbookapp\\wwwroot\\css\\spaceindex.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|solutionrelative:quickbookapp\\wwwroot\\css\\spaceindex.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|e:\\iti\\.net\\mvc\\privateoutdoor bookingapp\\quickbookapp\\wwwroot\\css\\spaceedit.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|solutionrelative:quickbookapp\\wwwroot\\css\\spaceedit.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|e:\\iti\\.net\\mvc\\privateoutdoor bookingapp\\quickbookapp\\views\\space\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|solutionrelative:quickbookapp\\views\\space\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|e:\\iti\\.net\\mvc\\privateoutdoor bookingapp\\quickbookapp\\views\\booking\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|solutionrelative:quickbookapp\\views\\booking\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|e:\\iti\\.net\\mvc\\privateoutdoor bookingapp\\quickbookapp\\wwwroot\\css\\hero.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|solutionrelative:quickbookapp\\wwwroot\\css\\hero.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|e:\\iti\\.net\\mvc\\privateoutdoor bookingapp\\quickbookapp\\views\\booking\\history.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|solutionrelative:quickbookapp\\views\\booking\\history.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|e:\\iti\\.net\\mvc\\privateoutdoor bookingapp\\quickbookapp\\views\\booking\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|solutionrelative:quickbookapp\\views\\booking\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|e:\\iti\\.net\\mvc\\privateoutdoor bookingapp\\quickbookapp\\wwwroot\\css\\bookingedit.css||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|solutionrelative:quickbookapp\\wwwroot\\css\\bookingedit.css||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|e:\\iti\\.net\\mvc\\privateoutdoor bookingapp\\quickbookapp\\views\\booking\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|solutionrelative:quickbookapp\\views\\booking\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|e:\\iti\\.net\\mvc\\privateoutdoor bookingapp\\quickbookapp\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|solutionrelative:quickbookapp\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|e:\\iti\\.net\\mvc\\privateoutdoor bookingapp\\quickbookapp\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|solutionrelative:quickbookapp\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|e:\\iti\\.net\\mvc\\privateoutdoor bookingapp\\quickbookapp\\viewmodel\\homevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|solutionrelative:quickbookapp\\viewmodel\\homevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|e:\\iti\\.net\\mvc\\privateoutdoor bookingapp\\quickbookapp\\viewmodel\\spacevm\\spacecreatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|solutionrelative:quickbookapp\\viewmodel\\spacevm\\spacecreatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|e:\\iti\\.net\\mvc\\privateoutdoor bookingapp\\quickbookapp\\viewmodel\\spacevm\\spaceeditvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|solutionrelative:quickbookapp\\viewmodel\\spacevm\\spaceeditvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|e:\\iti\\.net\\mvc\\privateoutdoor bookingapp\\quickbookapp\\viewmodel\\bookingviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|solutionrelative:quickbookapp\\viewmodel\\bookingviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|e:\\iti\\.net\\mvc\\privateoutdoor bookingapp\\quickbookapp\\viewmodel\\spacevm\\spacelistvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|solutionrelative:quickbookapp\\viewmodel\\spacevm\\spacelistvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|e:\\iti\\.net\\mvc\\privateoutdoor bookingapp\\quickbookapp\\viewmodel\\spacevm\\spacedetailsvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|solutionrelative:quickbookapp\\viewmodel\\spacevm\\spacedetailsvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|e:\\iti\\.net\\mvc\\privateoutdoor bookingapp\\quickbookapp\\viewmodel\\spacevm\\existingimagevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|solutionrelative:quickbookapp\\viewmodel\\spacevm\\existingimagevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|e:\\iti\\.net\\mvc\\privateoutdoor bookingapp\\quickbookapp\\viewmodel\\bookingvm\\bookingcreatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|solutionrelative:quickbookapp\\viewmodel\\bookingvm\\bookingcreatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|e:\\iti\\.net\\mvc\\privateoutdoor bookingapp\\quickbookapp\\models\\spacetype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|solutionrelative:quickbookapp\\models\\spacetype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|e:\\iti\\.net\\mvc\\privateoutdoor bookingapp\\quickbookapp\\services\\ibookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|solutionrelative:quickbookapp\\services\\ibookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|e:\\iti\\.net\\mvc\\privateoutdoor bookingapp\\quickbookapp\\services\\bookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|solutionrelative:quickbookapp\\services\\bookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|e:\\iti\\.net\\mvc\\privateoutdoor bookingapp\\quickbookapp\\services\\interfaces\\ispaceservice\\ispaceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|solutionrelative:quickbookapp\\services\\interfaces\\ispaceservice\\ispaceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|e:\\iti\\.net\\mvc\\privateoutdoor bookingapp\\quickbookapp\\services\\implementations\\spaceservice\\spaceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|solutionrelative:quickbookapp\\services\\implementations\\spaceservice\\spaceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|e:\\iti\\.net\\mvc\\privateoutdoor bookingapp\\quickbookapp\\wwwroot\\css\\spaceindex.css||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|solutionrelative:quickbookapp\\wwwroot\\css\\spaceindex.css||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|e:\\iti\\.net\\mvc\\privateoutdoor bookingapp\\quickbookapp\\wwwroot\\css\\spacecreate.css||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|solutionrelative:quickbookapp\\wwwroot\\css\\spacecreate.css||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|e:\\iti\\.net\\mvc\\privateoutdoor bookingapp\\quickbookapp\\viewmodel\\bookingvm\\bookingdetailsvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|solutionrelative:quickbookapp\\viewmodel\\bookingvm\\bookingdetailsvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|e:\\iti\\.net\\mvc\\privateoutdoor bookingapp\\quickbookapp\\viewmodel\\bookingvm\\bookinglistvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|solutionrelative:quickbookapp\\viewmodel\\bookingvm\\bookinglistvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|e:\\iti\\.net\\mvc\\privateoutdoor bookingapp\\quickbookapp\\models\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|solutionrelative:quickbookapp\\models\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|e:\\iti\\.net\\mvc\\privateoutdoor bookingapp\\quickbookapp\\services\\interfaces\\iimageservice\\iimageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|solutionrelative:quickbookapp\\services\\interfaces\\iimageservice\\iimageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|e:\\iti\\.net\\mvc\\privateoutdoor bookingapp\\quickbookapp\\models\\spaceimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|solutionrelative:quickbookapp\\models\\spaceimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|e:\\iti\\.net\\mvc\\privateoutdoor bookingapp\\quickbookapp\\middleware\\maxbookingsmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|solutionrelative:quickbookapp\\middleware\\maxbookingsmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|e:\\iti\\.net\\mvc\\privateoutdoor bookingapp\\quickbookapp\\wwwroot\\css\\history.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|solutionrelative:quickbookapp\\wwwroot\\css\\history.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|e:\\iti\\.net\\mvc\\privateoutdoor bookingapp\\quickbookapp\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|solutionrelative:quickbookapp\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|e:\\iti\\.net\\mvc\\privateoutdoor bookingapp\\quickbookapp\\migrations\\20260412103156_addspaceimages.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|solutionrelative:quickbookapp\\migrations\\20260412103156_addspaceimages.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|e:\\iti\\.net\\mvc\\privateoutdoor bookingapp\\quickbookapp\\migrations\\20260412101506_addspaceandbooking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|solutionrelative:quickbookapp\\migrations\\20260412101506_addspaceandbooking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|e:\\iti\\.net\\mvc\\privateoutdoor bookingapp\\quickbookapp\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|solutionrelative:quickbookapp\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|e:\\iti\\.net\\mvc\\privateoutdoor bookingapp\\quickbookapp\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0B7291F4-18DE-9B80-540F-3DF21AF3AF94}|QuickBookApp\\QuickBookApp.csproj|solutionrelative:quickbookapp\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 16,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "IBookingService.cs",
+              "DocumentMoniker": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\Services\\IBookingService.cs",
+              "RelativeDocumentMoniker": "QuickBookApp\\Services\\IBookingService.cs",
+              "ToolTip": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\Services\\IBookingService.cs",
+              "RelativeToolTip": "QuickBookApp\\Services\\IBookingService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T16:04:22.314Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BookingController.cs",
+              "DocumentMoniker": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\Controllers\\BookingController.cs",
+              "RelativeDocumentMoniker": "QuickBookApp\\Controllers\\BookingController.cs",
+              "ToolTip": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\Controllers\\BookingController.cs",
+              "RelativeToolTip": "QuickBookApp\\Controllers\\BookingController.cs",
+              "ViewState": "AgIAABUAAAAAUDMzMzMLwF8AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T13:05:43.573Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "BookingService.cs",
+              "DocumentMoniker": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\Services\\BookingService.cs",
+              "RelativeDocumentMoniker": "QuickBookApp\\Services\\BookingService.cs",
+              "ToolTip": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\Services\\BookingService.cs",
+              "RelativeToolTip": "QuickBookApp\\Services\\BookingService.cs",
+              "ViewState": "AgIAACgAAABA+v////8bwC8AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T16:05:34.551Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SpaceController.cs",
+              "DocumentMoniker": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\Controllers\\SpaceController.cs",
+              "RelativeDocumentMoniker": "QuickBookApp\\Controllers\\SpaceController.cs",
+              "ToolTip": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\Controllers\\SpaceController.cs",
+              "RelativeToolTip": "QuickBookApp\\Controllers\\SpaceController.cs",
+              "ViewState": "AgIAABYAAACwzczMzGw9wFoAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T10:53:42.097Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "SpaceService.cs",
+              "DocumentMoniker": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\Services\\Implementations\\SpaceService\\SpaceService.cs",
+              "RelativeDocumentMoniker": "QuickBookApp\\Services\\Implementations\\SpaceService\\SpaceService.cs",
+              "ToolTip": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\Services\\Implementations\\SpaceService\\SpaceService.cs",
+              "RelativeToolTip": "QuickBookApp\\Services\\Implementations\\SpaceService\\SpaceService.cs",
+              "ViewState": "AgIAADEAAAAAzszMzAwqwDcAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T10:43:16.652Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "ISpaceService.cs",
+              "DocumentMoniker": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\Services\\Interfaces\\ISpaceService\\ISpaceService.cs",
+              "RelativeDocumentMoniker": "QuickBookApp\\Services\\Interfaces\\ISpaceService\\ISpaceService.cs",
+              "ToolTip": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\Services\\Interfaces\\ISpaceService\\ISpaceService.cs",
+              "RelativeToolTip": "QuickBookApp\\Services\\Interfaces\\ISpaceService\\ISpaceService.cs",
+              "ViewState": "AgIAAAAAAACAAAAAAIApwAgAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T10:42:45.865Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\Views\\Space\\Create.cshtml",
+              "RelativeDocumentMoniker": "QuickBookApp\\Views\\Space\\Create.cshtml",
+              "ToolTip": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\Views\\Space\\Create.cshtml",
+              "RelativeToolTip": "QuickBookApp\\Views\\Space\\Create.cshtml",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAAwFgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-13T12:01:46.698Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "SpaceCreate.css",
+              "DocumentMoniker": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\wwwroot\\css\\SpaceCreate.css",
+              "RelativeDocumentMoniker": "QuickBookApp\\wwwroot\\css\\SpaceCreate.css",
+              "ToolTip": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\wwwroot\\css\\SpaceCreate.css",
+              "RelativeToolTip": "QuickBookApp\\wwwroot\\css\\SpaceCreate.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-04-13T15:20:46.652Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\Program.cs",
+              "RelativeDocumentMoniker": "QuickBookApp\\Program.cs",
+              "ToolTip": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\Program.cs",
+              "RelativeToolTip": "QuickBookApp\\Program.cs",
+              "ViewState": "AgIAABUAAAAMAAAAAOAwwCEAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T18:39:37.386Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{75c83ab3-5264-45e8-ad32-5c8a41ad477d}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{75c83ab3-5264-45e8-ad32-5c8a41ad477d}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{75c83ab3-5264-45e8-ad32-5c8a41ad477d}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "QuickBookApp\\Controllers\\AccountController.cs",
+              "ToolTip": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "QuickBookApp\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAB4AAACAJQAAAAAMwCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T18:43:33.814Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "LoginVM.cs",
+              "DocumentMoniker": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\ViewModel\\Authentication\\LoginVM.cs",
+              "RelativeDocumentMoniker": "QuickBookApp\\ViewModel\\Authentication\\LoginVM.cs",
+              "ToolTip": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\ViewModel\\Authentication\\LoginVM.cs",
+              "RelativeToolTip": "QuickBookApp\\ViewModel\\Authentication\\LoginVM.cs",
+              "ViewState": "AgIAAAcAAAAAMzMzMzMYwAsAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T18:42:49.984Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "RegisterVM.cs",
+              "DocumentMoniker": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\ViewModel\\Authentication\\RegisterVM.cs",
+              "RelativeDocumentMoniker": "QuickBookApp\\ViewModel\\Authentication\\RegisterVM.cs",
+              "ToolTip": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\ViewModel\\Authentication\\RegisterVM.cs",
+              "RelativeToolTip": "QuickBookApp\\ViewModel\\Authentication\\RegisterVM.cs",
+              "ViewState": "AgIAABgAAABgZmZmZmYfwB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T18:42:13.67Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "site.css",
+              "DocumentMoniker": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "QuickBookApp\\wwwroot\\css\\site.css",
+              "ToolTip": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "QuickBookApp\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAADMBAAAAAAAAAAAiwEcBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-04-08T14:00:41.823Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Space.cs",
+              "DocumentMoniker": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\Models\\Space.cs",
+              "RelativeDocumentMoniker": "QuickBookApp\\Models\\Space.cs",
+              "ToolTip": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\Models\\Space.cs",
+              "RelativeToolTip": "QuickBookApp\\Models\\Space.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAiwBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T10:20:57.362Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DbSeeder.cs",
+              "DocumentMoniker": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\Data\\DbSeeder.cs",
+              "RelativeDocumentMoniker": "QuickBookApp\\Data\\DbSeeder.cs",
+              "ToolTip": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\Data\\DbSeeder.cs",
+              "RelativeToolTip": "QuickBookApp\\Data\\DbSeeder.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAEAwwCAAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T18:20:04.408Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ImageService.cs",
+              "DocumentMoniker": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\Services\\Implementations\\ImageService\\ImageService.cs",
+              "RelativeDocumentMoniker": "QuickBookApp\\Services\\Implementations\\ImageService\\ImageService.cs",
+              "ToolTip": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\Services\\Implementations\\ImageService\\ImageService.cs",
+              "RelativeToolTip": "QuickBookApp\\Services\\Implementations\\ImageService\\ImageService.cs",
+              "ViewState": "AgIAAAQAAABOZmZmZmY3wBEAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T10:50:52.439Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\BookingDbContext\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "QuickBookApp\\BookingDbContext\\AppDbContext.cs",
+              "ToolTip": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\BookingDbContext\\AppDbContext.cs",
+              "RelativeToolTip": "QuickBookApp\\BookingDbContext\\AppDbContext.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAtwAcAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T13:15:32.877Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AppUser.cs",
+              "DocumentMoniker": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\Models\\AppUser.cs",
+              "RelativeDocumentMoniker": "QuickBookApp\\Models\\AppUser.cs",
+              "ToolTip": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\Models\\AppUser.cs",
+              "RelativeToolTip": "QuickBookApp\\Models\\AppUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAQAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T16:47:49.241Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\Views\\Space\\Edit.cshtml",
+              "RelativeDocumentMoniker": "QuickBookApp\\Views\\Space\\Edit.cshtml",
+              "ToolTip": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\Views\\Space\\Edit.cshtml",
+              "RelativeToolTip": "QuickBookApp\\Views\\Space\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-12T11:51:53.194Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Login.css",
+              "DocumentMoniker": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\wwwroot\\css\\Login.css",
+              "RelativeDocumentMoniker": "QuickBookApp\\wwwroot\\css\\Login.css",
+              "ToolTip": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\wwwroot\\css\\Login.css",
+              "RelativeToolTip": "QuickBookApp\\wwwroot\\css\\Login.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-04-13T19:14:04.083Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Register.css",
+              "DocumentMoniker": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\wwwroot\\css\\Register.css",
+              "RelativeDocumentMoniker": "QuickBookApp\\wwwroot\\css\\Register.css",
+              "ToolTip": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\wwwroot\\css\\Register.css",
+              "RelativeToolTip": "QuickBookApp\\wwwroot\\css\\Register.css",
+              "ViewState": "AgIAACAAAACAzMzMzMwYwGUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-04-13T19:09:37.771Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "QuickBookApp\\Views\\Account\\Register.cshtml",
+              "ToolTip": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "QuickBookApp\\Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-13T18:55:31.623Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "QuickBookApp\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "QuickBookApp\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAEQAAAAAzczMzEwlwFEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-10T21:30:58.177Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "QuickBookApp\\Views\\Account\\Login.cshtml",
+              "ToolTip": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "QuickBookApp\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAA4AAACA0szMzMwHwAoAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-13T18:56:27.479Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\appsettings.json",
+              "RelativeDocumentMoniker": "QuickBookApp\\appsettings.json",
+              "ToolTip": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\appsettings.json",
+              "RelativeToolTip": "QuickBookApp\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-12T09:45:23.174Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\Views\\Space\\Details.cshtml",
+              "RelativeDocumentMoniker": "QuickBookApp\\Views\\Space\\Details.cshtml",
+              "ToolTip": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\Views\\Space\\Details.cshtml",
+              "RelativeToolTip": "QuickBookApp\\Views\\Space\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-12T11:58:43.778Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "SpaceEdit.css",
+              "DocumentMoniker": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\wwwroot\\css\\SpaceEdit.css",
+              "RelativeDocumentMoniker": "QuickBookApp\\wwwroot\\css\\SpaceEdit.css",
+              "ToolTip": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\wwwroot\\css\\SpaceEdit.css",
+              "RelativeToolTip": "QuickBookApp\\wwwroot\\css\\SpaceEdit.css",
+              "ViewState": "AgIAAJAAAADAnJmZmZkMwJsAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-04-13T12:10:22.267Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "SpaceDetails.css",
+              "DocumentMoniker": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\wwwroot\\css\\SpaceDetails.css",
+              "RelativeDocumentMoniker": "QuickBookApp\\wwwroot\\css\\SpaceDetails.css",
+              "ToolTip": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\wwwroot\\css\\SpaceDetails.css",
+              "RelativeToolTip": "QuickBookApp\\wwwroot\\css\\SpaceDetails.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-04-13T12:07:37.059Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\Views\\Booking\\Edit.cshtml",
+              "RelativeDocumentMoniker": "QuickBookApp\\Views\\Booking\\Edit.cshtml",
+              "ToolTip": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\Views\\Booking\\Edit.cshtml",
+              "RelativeToolTip": "QuickBookApp\\Views\\Booking\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-13T10:54:58.371Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "SpaceIndex.css",
+              "DocumentMoniker": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\wwwroot\\css\\SpaceIndex.css",
+              "RelativeDocumentMoniker": "QuickBookApp\\wwwroot\\css\\SpaceIndex.css",
+              "ToolTip": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\wwwroot\\css\\SpaceIndex.css",
+              "RelativeToolTip": "QuickBookApp\\wwwroot\\css\\SpaceIndex.css",
+              "ViewState": "AgIAAMMAAACgZmZmZqYuwNIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-04-13T15:28:20.152Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\Views\\Booking\\Index.cshtml",
+              "RelativeDocumentMoniker": "QuickBookApp\\Views\\Booking\\Index.cshtml",
+              "ToolTip": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\Views\\Booking\\Index.cshtml",
+              "RelativeToolTip": "QuickBookApp\\Views\\Booking\\Index.cshtml",
+              "ViewState": "AgIAAEMAAAAgAAAAAIAbwE0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-12T13:16:49.601Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "History.cshtml",
+              "DocumentMoniker": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\Views\\Booking\\History.cshtml",
+              "RelativeDocumentMoniker": "QuickBookApp\\Views\\Booking\\History.cshtml",
+              "ToolTip": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\Views\\Booking\\History.cshtml",
+              "RelativeToolTip": "QuickBookApp\\Views\\Booking\\History.cshtml",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAQwDUAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-10T21:22:01.676Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Hero.css",
+              "DocumentMoniker": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\wwwroot\\css\\Hero.css",
+              "RelativeDocumentMoniker": "QuickBookApp\\wwwroot\\css\\Hero.css",
+              "ToolTip": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\wwwroot\\css\\Hero.css",
+              "RelativeToolTip": "QuickBookApp\\wwwroot\\css\\Hero.css",
+              "ViewState": "AgIAAAoBAAAAzMzMzMwawBEBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-04-13T13:27:36.792Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "HomeVM.cs",
+              "DocumentMoniker": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\ViewModel\\HomeVM.cs",
+              "RelativeDocumentMoniker": "QuickBookApp\\ViewModel\\HomeVM.cs",
+              "ToolTip": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\ViewModel\\HomeVM.cs",
+              "RelativeToolTip": "QuickBookApp\\ViewModel\\HomeVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T13:42:18.615Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "QuickBookApp\\Controllers\\HomeController.cs",
+              "ToolTip": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "QuickBookApp\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAB4AAAAA+P/////1vw8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T13:40:59.229Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "BookingEdit.css",
+              "DocumentMoniker": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\wwwroot\\css\\BookingEdit.css",
+              "RelativeDocumentMoniker": "QuickBookApp\\wwwroot\\css\\BookingEdit.css",
+              "ToolTip": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\wwwroot\\css\\BookingEdit.css",
+              "RelativeToolTip": "QuickBookApp\\wwwroot\\css\\BookingEdit.css",
+              "ViewState": "AgIAAGIAAAAAAAAAAAAcwHkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-04-13T14:09:48.996Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "QuickBookApp\\Views\\Home\\Index.cshtml",
+              "ToolTip": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "QuickBookApp\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-09T07:44:28.048Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\Views\\Booking\\Create.cshtml",
+              "RelativeDocumentMoniker": "QuickBookApp\\Views\\Booking\\Create.cshtml",
+              "ToolTip": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\Views\\Booking\\Create.cshtml",
+              "RelativeToolTip": "QuickBookApp\\Views\\Booking\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-12T10:10:45.971Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "SpaceCreateVM.cs",
+              "DocumentMoniker": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\ViewModel\\SpaceVM\\SpaceCreateVM.cs",
+              "RelativeDocumentMoniker": "QuickBookApp\\ViewModel\\SpaceVM\\SpaceCreateVM.cs",
+              "ToolTip": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\ViewModel\\SpaceVM\\SpaceCreateVM.cs",
+              "RelativeToolTip": "QuickBookApp\\ViewModel\\SpaceVM\\SpaceCreateVM.cs",
+              "ViewState": "AgIAAAsAAADgnZmZmRkuwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T10:27:10.371Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "SpaceEditVM.cs",
+              "DocumentMoniker": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\ViewModel\\SpaceVM\\SpaceEditVM.cs",
+              "RelativeDocumentMoniker": "QuickBookApp\\ViewModel\\SpaceVM\\SpaceEditVM.cs",
+              "ToolTip": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\ViewModel\\SpaceVM\\SpaceEditVM.cs",
+              "RelativeToolTip": "QuickBookApp\\ViewModel\\SpaceVM\\SpaceEditVM.cs",
+              "ViewState": "AgIAAA8AAABQZmZmZqYwwBYAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T10:28:00.637Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "BookingViewModel.cs",
+              "DocumentMoniker": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\ViewModel\\BookingViewModel.cs",
+              "RelativeDocumentMoniker": "QuickBookApp\\ViewModel\\BookingViewModel.cs",
+              "ToolTip": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\ViewModel\\BookingViewModel.cs",
+              "RelativeToolTip": "QuickBookApp\\ViewModel\\BookingViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T09:58:55.754Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "SpaceListVM.cs",
+              "DocumentMoniker": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\ViewModel\\SpaceVM\\SpaceListVM.cs",
+              "RelativeDocumentMoniker": "QuickBookApp\\ViewModel\\SpaceVM\\SpaceListVM.cs",
+              "ToolTip": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\ViewModel\\SpaceVM\\SpaceListVM.cs",
+              "RelativeToolTip": "QuickBookApp\\ViewModel\\SpaceVM\\SpaceListVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T10:26:16.421Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "SpaceDetailsVM.cs",
+              "DocumentMoniker": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\ViewModel\\SpaceVM\\SpaceDetailsVM.cs",
+              "RelativeDocumentMoniker": "QuickBookApp\\ViewModel\\SpaceVM\\SpaceDetailsVM.cs",
+              "ToolTip": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\ViewModel\\SpaceVM\\SpaceDetailsVM.cs",
+              "RelativeToolTip": "QuickBookApp\\ViewModel\\SpaceVM\\SpaceDetailsVM.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAA4wA0AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T10:26:46.872Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "ExistingImageVM.cs",
+              "DocumentMoniker": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\ViewModel\\SpaceVM\\ExistingImageVM.cs",
+              "RelativeDocumentMoniker": "QuickBookApp\\ViewModel\\SpaceVM\\ExistingImageVM.cs",
+              "ToolTip": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\ViewModel\\SpaceVM\\ExistingImageVM.cs",
+              "RelativeToolTip": "QuickBookApp\\ViewModel\\SpaceVM\\ExistingImageVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T12:44:07.766Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "BookingCreateVM.cs",
+              "DocumentMoniker": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\ViewModel\\BookingVM\\BookingCreateVM.cs",
+              "RelativeDocumentMoniker": "QuickBookApp\\ViewModel\\BookingVM\\BookingCreateVM.cs",
+              "ToolTip": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\ViewModel\\BookingVM\\BookingCreateVM.cs",
+              "RelativeToolTip": "QuickBookApp\\ViewModel\\BookingVM\\BookingCreateVM.cs",
+              "ViewState": "AgIAAAoAAABINzMzM7McwBUAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T10:24:15.361Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "SpaceType.cs",
+              "DocumentMoniker": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\Models\\SpaceType.cs",
+              "RelativeDocumentMoniker": "QuickBookApp\\Models\\SpaceType.cs",
+              "ToolTip": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\Models\\SpaceType.cs",
+              "RelativeToolTip": "QuickBookApp\\Models\\SpaceType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T13:02:01.451Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "SpaceIndex.css",
+              "DocumentMoniker": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\wwwroot\\css\\SpaceIndex.css",
+              "RelativeDocumentMoniker": "QuickBookApp\\wwwroot\\css\\SpaceIndex.css",
+              "ToolTip": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\wwwroot\\css\\SpaceIndex.css",
+              "RelativeToolTip": "QuickBookApp\\wwwroot\\css\\SpaceIndex.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAANIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-04-13T12:11:24.13Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "SpaceCreate.css",
+              "DocumentMoniker": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\wwwroot\\css\\SpaceCreate.css",
+              "RelativeDocumentMoniker": "QuickBookApp\\wwwroot\\css\\SpaceCreate.css",
+              "ToolTip": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\wwwroot\\css\\SpaceCreate.css",
+              "RelativeToolTip": "QuickBookApp\\wwwroot\\css\\SpaceCreate.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-04-13T12:03:05.817Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "BookingDetailsVM.cs",
+              "DocumentMoniker": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\ViewModel\\BookingVM\\BookingDetailsVM.cs",
+              "RelativeDocumentMoniker": "QuickBookApp\\ViewModel\\BookingVM\\BookingDetailsVM.cs",
+              "ToolTip": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\ViewModel\\BookingVM\\BookingDetailsVM.cs",
+              "RelativeToolTip": "QuickBookApp\\ViewModel\\BookingVM\\BookingDetailsVM.cs",
+              "ViewState": "AgIAAAQAAAAwm5mZmXk8wBAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T10:23:11.683Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "BookingListVM.cs",
+              "DocumentMoniker": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\ViewModel\\BookingVM\\BookingListVM.cs",
+              "RelativeDocumentMoniker": "QuickBookApp\\ViewModel\\BookingVM\\BookingListVM.cs",
+              "ToolTip": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\ViewModel\\BookingVM\\BookingListVM.cs",
+              "RelativeToolTip": "QuickBookApp\\ViewModel\\BookingVM\\BookingListVM.cs",
+              "ViewState": "AgIAAAQAAAAAmpmZmRkvwAgAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T10:22:44.043Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Booking.cs",
+              "DocumentMoniker": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\Models\\Booking.cs",
+              "RelativeDocumentMoniker": "QuickBookApp\\Models\\Booking.cs",
+              "ToolTip": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\Models\\Booking.cs",
+              "RelativeToolTip": "QuickBookApp\\Models\\Booking.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T10:43:38.883Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "IImageService.cs",
+              "DocumentMoniker": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\Services\\Interfaces\\IImageService\\IImageService.cs",
+              "RelativeDocumentMoniker": "QuickBookApp\\Services\\Interfaces\\IImageService\\IImageService.cs",
+              "ToolTip": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\Services\\Interfaces\\IImageService\\IImageService.cs",
+              "RelativeToolTip": "QuickBookApp\\Services\\Interfaces\\IImageService\\IImageService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T10:49:50.859Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "20260412103156_AddSpaceImages.cs",
+              "DocumentMoniker": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\Migrations\\20260412103156_AddSpaceImages.cs",
+              "RelativeDocumentMoniker": "QuickBookApp\\Migrations\\20260412103156_AddSpaceImages.cs",
+              "ToolTip": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\Migrations\\20260412103156_AddSpaceImages.cs",
+              "RelativeToolTip": "QuickBookApp\\Migrations\\20260412103156_AddSpaceImages.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T10:31:56.565Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "SpaceImage.cs",
+              "DocumentMoniker": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\Models\\SpaceImage.cs",
+              "RelativeDocumentMoniker": "QuickBookApp\\Models\\SpaceImage.cs",
+              "ToolTip": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\Models\\SpaceImage.cs",
+              "RelativeToolTip": "QuickBookApp\\Models\\SpaceImage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T10:30:14.079Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "20260412101506_AddSpaceAndBooking.cs",
+              "DocumentMoniker": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\Migrations\\20260412101506_AddSpaceAndBooking.cs",
+              "RelativeDocumentMoniker": "QuickBookApp\\Migrations\\20260412101506_AddSpaceAndBooking.cs",
+              "ToolTip": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\Migrations\\20260412101506_AddSpaceAndBooking.cs",
+              "RelativeToolTip": "QuickBookApp\\Migrations\\20260412101506_AddSpaceAndBooking.cs",
+              "ViewState": "AgIAAFQAAACAAgAAAEAtwFwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T10:15:07.284Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "MaxBookingsMiddleware.cs",
+              "DocumentMoniker": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\Middleware\\MaxBookingsMiddleware.cs",
+              "RelativeDocumentMoniker": "QuickBookApp\\Middleware\\MaxBookingsMiddleware.cs",
+              "ToolTip": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\Middleware\\MaxBookingsMiddleware.cs",
+              "RelativeToolTip": "QuickBookApp\\Middleware\\MaxBookingsMiddleware.cs",
+              "ViewState": "AgIAAA0AAABAaGZmZuYhwBUAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T10:11:27.269Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "History.css",
+              "DocumentMoniker": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\wwwroot\\css\\History.css",
+              "RelativeDocumentMoniker": "QuickBookApp\\wwwroot\\css\\History.css",
+              "ToolTip": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\wwwroot\\css\\History.css",
+              "RelativeToolTip": "QuickBookApp\\wwwroot\\css\\History.css",
+              "ViewState": "AgIAAIEAAAAAAAAAAAAkwJUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-04-10T21:22:40.183Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "QuickBookApp\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "E:\\iti\\.net\\MVC\\PrivateOutdoor BookingApp\\QuickBookApp\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "QuickBookApp\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-09T09:46:25.292Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

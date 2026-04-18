@@ -1,0 +1,111 @@
+﻿@model QuickBookApp.ViewModel.BookingViewModel
+@section Styles {
+    <link rel="stylesheet" href="~/css/BookingCreate.css" asp-append-version="true" />
+}
+
+<div class="booking-page py-5">
+
+    <div class="container">
+
+        <div class="row justify-content-center align-items-center g-5">
+
+            <!-- LEFT INFO CARD -->
+            <div class="col-lg-5">
+
+                <div class="booking-info-card">
+
+                    <div class="glass-badge">
+                        <i class="bi bi-lightning-charge"></i> Fast Booking
+                    </div>
+
+                    <h2 class="fw-bold mt-3">
+                        Book <span class="text-accent">@ViewBag.SpaceName</span>
+                    </h2>
+
+                    <p class="text-muted mt-3">
+                        Secure your spot in seconds. No delays, no complexity — just choose your details and confirm.
+                    </p>
+
+                    <div class="info-box mt-4">
+                        <div>
+                            <i class="bi bi-shield-check"></i>
+                            <span>Secure & Trusted Booking</span>
+                        </div>
+                        <div>
+                            <i class="bi bi-clock"></i>
+                            <span>Instant Confirmation</span>
+                        </div>
+                        <div>
+                            <i class="bi bi-geo-alt"></i>
+                            <span>Flexible Locations</span>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- RIGHT FORM CARD -->
+            <div class="col-lg-6">
+
+                <div class="booking-form-card">
+
+                    <div class="form-header">
+                        <h4 class="fw-bold mb-1">Complete your booking</h4>
+                        <p class="text-muted small">Just a few details and you're done</p>
+                    </div>
+
+                    <form asp-action="Create" method="post">
+
+                        <input type="hidden" asp-for="SpaceId" />
+
+                        <div class="row g-3">
+
+                            <div class="col-12">
+                                <input asp-for="CustomerName" class="form-control modern-input" placeholder="Your full name" />
+                                <span asp-validation-for="CustomerName" class="text-danger small"></span>
+                            </div>
+
+                            <div class="col-md-6">
+                                <input asp-for="Phone" class="form-control modern-input" placeholder="Phone number" />
+                            </div>
+
+                            <div class="col-md-6">
+                                <input asp-for="EventType" class="form-control modern-input" placeholder="Event type" />
+                            </div>
+
+                            <div class="col-md-6">
+                                <input asp-for="Duration" type="number" min="1" class="form-control modern-input" placeholder="Hours" />
+                            </div>
+
+                            <div class="col-md-6">
+                                <input asp-for="AppointmentDate" type="date" class="form-control modern-input" />
+                            </div>
+
+                            <div class="col-12 mt-3">
+
+                                <button type="submit" class="btn btn-gradient w-100">
+                                    Confirm Booking
+                                    <i class="bi bi-arrow-right ms-2"></i>
+                                </button>
+
+                                <a asp-controller="Space" asp-action="Index"
+                                   class="btn btn-outline-modern w-100 mt-2">
+                                    Cancel
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>

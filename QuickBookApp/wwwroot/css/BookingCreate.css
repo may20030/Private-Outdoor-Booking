@@ -1,0 +1,140 @@
+﻿/* =========================
+   THEME VARIABLES
+========================= */
+:root {
+    --bg: #f8fafc;
+    --card: #ffffff;
+    --text: #0f172a;
+    --muted: #64748b;
+    --accent: #14b8a6;
+    --border: #e2e8f0;
+    --shadow: rgba(0,0,0,.08);
+}
+
+[data-theme="dark"] {
+    --bg: #0f172a;
+    --card: #1e293b;
+    --text: #ffffff;
+    --muted: #cbd5e1;
+    --accent: #14b8a6;
+    --border: #334155;
+    --shadow: rgba(0,0,0,.4);
+}
+
+/* =========================
+   PAGE
+========================= */
+.booking-page {
+    background: var(--bg);
+    min-height: 100vh;
+}
+
+/* =========================
+   LEFT INFO CARD
+========================= */
+.booking-info-card {
+    background: linear-gradient(135deg,var(--accent),#0ea5e9);
+    color: #fff;
+    padding: 40px;
+    border-radius: 25px;
+    box-shadow: 0 20px 40px var(--shadow);
+    position: relative;
+    overflow: hidden;
+}
+
+    .booking-info-card h2 {
+        color: #fff;
+    }
+
+    .booking-info-card p {
+        color: rgba(255,255,255,.8);
+    }
+
+.glass-badge {
+    display: inline-flex;
+    gap: 8px;
+    align-items: center;
+    background: rgba(255,255,255,.15);
+    padding: 6px 12px;
+    border-radius: 999px;
+    font-size: 12px;
+    backdrop-filter: blur(10px);
+}
+
+.info-box {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+    .info-box div {
+        display: flex;
+        gap: 10px;
+        align-items: center;
+        font-size: 14px;
+    }
+
+/* =========================
+   FORM CARD
+========================= */
+.booking-form-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 25px;
+    padding: 35px;
+    box-shadow: 0 20px 40px var(--shadow);
+}
+
+/* Header */
+.form-header h4 {
+    color: var(--text);
+}
+
+.form-header p {
+    color: var(--muted);
+}
+
+/* Inputs */
+.modern-input {
+    border: 1px solid var(--border);
+    background: transparent;
+    padding: 14px;
+    border-radius: 14px;
+    color: var(--text);
+    transition: .3s;
+}
+
+    .modern-input:focus {
+        border-color: var(--accent);
+        box-shadow: 0 0 0 4px rgba(20,184,166,.15);
+    }
+
+/* =========================
+   BUTTONS
+========================= */
+.btn-gradient {
+    background: linear-gradient(135deg,#14b8a6,#0ea5e9);
+    border: none;
+    color: #fff;
+    padding: 14px;
+    border-radius: 14px;
+    font-weight: bold;
+    transition: .3s;
+}
+
+    .btn-gradient:hover {
+        transform: translateY(-2px);
+    }
+
+.btn-outline-modern {
+    border: 1px solid var(--border);
+    color: var(--text);
+    padding: 12px;
+    border-radius: 14px;
+    background: transparent;
+}
+
+    .btn-outline-modern:hover {
+        background: var(--border);
+    }

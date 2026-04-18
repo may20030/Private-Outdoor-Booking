@@ -1,0 +1,113 @@
+﻿:root {
+    --bg: #f8fafc;
+    --card: #ffffff;
+    --text: #0f172a;
+    --muted: #64748b;
+    --accent: #008b9b;
+    --border: #e2e8f0;
+    --shadow: rgba(0,0,0,.08);
+}
+
+[data-theme="dark"] {
+    --bg: #0f172a;
+    --card: #1e293b;
+    --text: #ffffff;
+    --muted: #cbd5e1;
+    --accent: #008b9b;
+    --border: #334155;
+    --shadow: rgba(0,0,0,.4);
+}
+
+/* Base */
+body {
+    background-color: var(--bg);
+    color: var(--text);
+}
+
+/* Card */
+.card {
+    background-color: var(--card);
+    color: var(--text);
+    border: 1px solid var(--border);
+}
+
+/* Hover */
+.booking-card {
+    transition: 0.3s ease;
+}
+
+    .booking-card:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 25px 50px rgba(0, 139, 155, 0.15);
+    }
+
+/* Text */
+.text-muted {
+    color: var(--muted) !important;
+}
+
+.text-primary {
+    color: var(--accent) !important;
+}
+
+/* Buttons */
+.btn-primary {
+    background-color: var(--accent);
+    border-color: var(--accent);
+}
+
+    .btn-primary:hover {
+        filter: brightness(0.9);
+    }
+
+/* White buttons */
+.btn-white {
+    background-color: var(--card);
+    color: var(--text);
+}
+
+/* Soft buttons */
+.btn-soft-info {
+    background-color: rgba(0, 139, 155, 0.1);
+    color: var(--accent);
+}
+
+.btn-soft-danger {
+    background-color: rgba(239, 68, 68, 0.1);
+    color: #ef4444;
+}
+
+/* Inputs */
+.form-control {
+    background-color: var(--card);
+    color: var(--text);
+    border: 1px solid var(--border);
+}
+
+    .form-control::placeholder {
+        color: var(--muted);
+    }
+
+    .form-control:focus {
+        border-color: var(--accent);
+        box-shadow: 0 0 0 0.2rem rgba(0, 139, 155, 0.25);
+    }
+
+/* Badge */
+.bg-soft-primary {
+    background-color: rgba(0, 139, 155, 0.12) !important;
+    color: var(--accent) !important;
+    border: 1px solid rgba(0, 139, 155, 0.3);
+}
+
+/* Alert */
+.alert {
+    background-color: var(--card);
+    color: var(--text);
+    border: 1px solid var(--border);
+}
+
+/* Empty state */
+.bg-white {
+    background-color: var(--card) !important;
+}

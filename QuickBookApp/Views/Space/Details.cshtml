@@ -1,0 +1,115 @@
+﻿@model QuickBookApp.ViewModel.SpaceVM.SpaceDetailsVM
+
+@{
+    ViewData["Title"] = "Space Details";
+    var firstImage = Model.Images != null && Model.Images.Any()
+        ? Model.Images.First()
+        : "/images/no-image.jpg";
+}
+
+@section Styles {
+    <link rel="stylesheet" href="~/css/SpaceDetails.css" asp-append-version="true" />
+}
+
+<div class="page-wrapper">
+
+    <div class="container-modern">
+
+        <div class="card-modern details-card">
+
+            <!-- IMAGE SECTION -->
+            <div class="image-section">
+
+                <img src="@firstImage" id="mainPreview" class="main-image" />
+
+                @if (Model.Images != null && Model.Images.Any())
+                {
+                    <div class="thumbs">
+                        @foreach (var img in Model.Images)
+                        {
+                            <img src="@img" onclick="changeImage('@img')" />
+                        }
+                    </div>
+                }
+
+            </div>
+
+            <!-- CONTENT -->
+            <div class="content-section">
+
+                <div class="header-row">
+                    <div>
+                        <h1>@Model.Name</h1>
+                        <p class="location">📍 @Model.Location</p>
+                        <span class="badge">@Model.Type</span>
+                    </div>
+
+                    <div class="price">
+                        $@Model.PricePerHour / Hour
+                    </div>
+                </div>
+
+                <!-- FEATURES -->
+                <div class="features">
+
+                    <div class="feature">
+                        <span>Capacity</span>
+                        <strong>@Model.Capacity People</strong>
+                    </div>
+
+                    <div class="feature">
+                        <span>Price</span>
+                        <strong>$@Model.PricePerHour</strong>
+                    </div>
+
+                    <div class="feature">
+                        <span>Type</span>
+                        <strong>@Model.Type</strong>
+                    </div>
+
+                </div>
+
+                <!-- BOOKINGS -->
+                @if (Model.BookingsCustomers != null && Model.BookingsCustomers.Any())
+                {
+                    <div class="bookings">
+                        <h3>Recent Bookings</h3>
+
+                        @foreach (var item in Model.BookingsCustomers)
+                        {
+                            <div class="booking-item">
+                                👤 @item
+                            </div>
+                        }
+                    </div>
+                }
+
+                <!-- BUTTONS -->
+                <div class="actions">
+
+                    <a asp-action="Index" class="btn-outline-modern">
+                        Back To Spaces
+                    </a>
+
+                    <a asp-controller="Booking"
+                           asp-action="Create"
+                           asp-route-spaceId="@Model.Id"
+                           class="btn-gradient">
+                        Book Now
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script>
+    function changeImage(src) {
+        document.getElementById("mainPreview").src = src;
+    }
+</script>

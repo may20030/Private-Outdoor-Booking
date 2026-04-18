@@ -1,0 +1,105 @@
+﻿@model QuickBookApp.ViewModel.BookingViewModel
+@section Styles {
+    <link rel="stylesheet" href="~/css/BookingEdit.css" asp-append-version="true" />
+}
+
+<div class="edit-booking-page py-5">
+
+    <div class="container">
+
+        <div class="row justify-content-center g-5">
+
+            <!-- LEFT INFO -->
+            <div class="col-lg-4">
+
+                <div class="edit-side-card">
+
+                    <div class="edit-icon">
+                        <i class="bi bi-pencil-square"></i>
+                    </div>
+
+                    <h3 class="fw-bold mt-3">Edit Booking</h3>
+
+                    <p class="text-muted mt-2">
+                        Update your booking details anytime. Changes will be saved instantly.
+                    </p>
+
+                    <div class="mini-info mt-4">
+                        <p><i class="bi bi-building"></i> @ViewBag.SpaceName</p>
+                        <p><i class="bi bi-clock"></i> Flexible Update</p>
+                        <p><i class="bi bi-shield-check"></i> Secure Changes</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- FORM -->
+            <div class="col-lg-7">
+
+                <div class="edit-form-card">
+
+                    <div class="d-flex justify-content-between align-items-center mb-4">
+
+                        <h4 class="fw-bold m-0">Update Details</h4>
+
+                        <a asp-controller="Booking" asp-action="Index" class="back-link">
+                            <i class="bi bi-arrow-left"></i> Back
+                        </a>
+
+                    </div>
+
+                    <form asp-action="Edit" method="post">
+
+                        <input type="hidden" asp-for="Id" />
+                        <input type="hidden" asp-for="SpaceId" />
+
+                        <div class="row g-3">
+
+                            <div class="col-12">
+                                <input asp-for="CustomerName" class="form-control modern-input" placeholder="Customer Name" />
+                                <span asp-validation-for="CustomerName" class="text-danger small"></span>
+                            </div>
+
+                            <div class="col-md-6">
+                                <input asp-for="Phone" class="form-control modern-input" placeholder="Phone" />
+                            </div>
+
+                            <div class="col-md-6">
+                                <input asp-for="EventType" class="form-control modern-input" placeholder="Event Type" />
+                            </div>
+
+                            <div class="col-md-6">
+                                <input asp-for="Duration" type="number" min="1" class="form-control modern-input" placeholder="Duration" />
+                            </div>
+
+                            <div class="col-md-6">
+                                <input asp-for="AppointmentDate" type="datetime-local" class="form-control modern-input" />
+                            </div>
+
+                            <div class="col-12 mt-3 d-flex gap-3 flex-wrap">
+
+                                <button type="submit" class="btn btn-gradient flex-grow-1">
+                                    Save Changes
+                                </button>
+
+                                <a asp-controller="Booking" asp-action="Index"
+                                       class="btn btn-outline-modern flex-grow-1">
+                                    Cancel
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
